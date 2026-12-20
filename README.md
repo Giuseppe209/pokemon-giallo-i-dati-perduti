@@ -4,7 +4,7 @@ Una mod amatoriale di Pokémon Giallo, solo per Game Boy Color.
 Il Kanto che conosci, più fluido e più vivo. E dopo la LEGA, un'avventura mai vista.
 
 > **Esce il 25 dicembre 2026.**
-> Qui trovi solo la patch: serve la tua copia del gioco originale.
+> Qui trovi solo la patch: serve la tua copia della **ROM italiana di Pokémon Giallo**.
 
 ---
 
@@ -210,7 +210,7 @@ Oltre 60 correzioni, dall'elenco dei bug noti del progetto pret. Alcuni esempi:
 
 ## Come applicare la patch
 
-1. Procurati la tua copia del gioco originale (un file .gbc ricavato dalla tua cartuccia).
+1. Procurati la tua copia della **ROM italiana di Pokémon Giallo** (un file .gbc ricavato dalla tua cartuccia). Le versioni in altre lingue non funzionano.
 2. Scarica la patch dalla pagina delle uscite di questo progetto.
 3. Applicala con uno strumento per patch, per esempio **Floating IPS** (Windows) o **Rom Patcher JS** (dal browser).
 4. Avvia il file ottenuto su un emulatore Game Boy Color o su una cartuccia con orologio.
@@ -237,7 +237,8 @@ Sì: OPZIONI → GRAFICA → FLUIDITÀ su NO.
 No: si corre tenendo premuto B.
 
 **In che lingua è?**
-In italiano.
+In italiano, e la patch va applicata alla ROM italiana di Pokémon Giallo.
+Le altre lingue sono in sviluppo per il 2027.
 
 **Quanto è lunga la parte nuova?**
 Non te lo diciamo. Niente spoiler: scoprilo giocando.
