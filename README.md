@@ -256,11 +256,11 @@ Non te lo diciamo. Niente spoiler: scoprilo giocando.
 - **Sandingo** ("Pokémon Beyond Red and Blue"): icone dei +34 ???
 - Icone del set MiniDex: **Chamber**, **Soloo993**, **Blue Emerald**, **Lake**, **Neslug**, **Pikachu25**.
 - Grafica, sprite, animazioni e testi italiani di Pokémon Oro, Argento e Cristallo: **GAME FREAK**.
-- Mappe, animazioni e grafica con l'aiuto di **Google Gemini**.
+- Mappe, animazioni, filmati e grafica con l'aiuto di **Google Gemini (Nano Banana)**.
 
 **Musiche**
 - Brani nuovi e remix: **Giuseppe Africola**. I remix rielaborano i temi classici dei giochi Pokémon (GAME FREAK).
-- Musica dei titoli di coda di Oro e Argento: **Junichi Masuda** e **Go Ichinose**.
+- Musiche originali di Pokémon Oro, Argento e Cristallo, convertite per il Giallo, tra cui il tema dei titoli di coda (Go Ichinose, Junichi Masuda): **GAME FREAK**.
 
 **Ricerche e archivi**
 - **Helix Chamber**, **The Cutting Room Floor** (tcrf.net).
