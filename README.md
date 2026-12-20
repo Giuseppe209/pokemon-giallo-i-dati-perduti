@@ -259,6 +259,7 @@ Non te lo diciamo. Niente spoiler: scoprilo giocando.
 
 **Musiche**
 - Brani nuovi e remix: **Giuseppe Africola**. I remix rielaborano i temi classici dei giochi Pokémon (GAME FREAK).
+- Musica dei titoli di coda di Oro e Argento: **Junichi Masuda** e **Go Ichinose**.
 - Mappe, animazioni e grafica con l'aiuto di **Google Gemini**.
 
 **Ricerche e archivi**
