@@ -255,8 +255,10 @@ Non te lo diciamo. Niente spoiler: scoprilo giocando.
 - **Davide Canani** ("Pokémon Dreams"): sprite frontali dei +34 ???
 - **Sandingo** ("Pokémon Beyond Red and Blue"): icone dei +34 ???
 - Icone del set MiniDex: **Chamber**, **Soloo993**, **Blue Emerald**, **Lake**, **Neslug**, **Pikachu25**.
-- Grafica, sprite, animazioni, musiche e testi italiani di Pokémon Oro, Argento e Cristallo: **GAME FREAK**.
-- Musica dei titoli di coda di Oro e Argento: **Junichi Masuda** e **Go Ichinose**.
+- Grafica, sprite, animazioni e testi italiani di Pokémon Oro, Argento e Cristallo: **GAME FREAK**.
+
+**Musiche**
+- Brani nuovi e remix: **Giuseppe Africola**. I remix rielaborano i temi classici dei giochi Pokémon (GAME FREAK).
 - Mappe, animazioni e grafica con l'aiuto di **Google Gemini**.
 
 **Ricerche e archivi**
