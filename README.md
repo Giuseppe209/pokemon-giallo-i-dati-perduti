@@ -1,5 +1,9 @@
 # Pokémon Giallo – I DATI PERDUTI
 
+[![Guarda il trailer ufficiale su YouTube](https://i.ytimg.com/vi/PaYc_o0xnDc/maxresdefault.jpg)](https://youtu.be/PaYc_o0xnDc)
+
+▶ **[Guarda il trailer ufficiale](https://youtu.be/PaYc_o0xnDc)**
+
 Una mod amatoriale di Pokémon Giallo, solo per Game Boy Color.
 Il Kanto che conosci, più fluido e più vivo. E dopo la LEGA, un'avventura mai vista.
 
