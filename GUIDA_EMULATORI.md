@@ -120,14 +120,15 @@ Dal [Play Store](https://play.google.com/store/apps/details?id=com.nostalgiaemul
 |---|---|
 | **Emulation Quality** | **High**. Con Low e Medium lo schermo si aggiorna meno spesso e il movimento può andare a scatti. Se con High il gioco rallenta, usa Medium |
 | **Load Battery Saves**, **Save Battery Saves** | **accesi**: sono i salvataggi del gioco |
-| **Quick Save/Load** | **spento**: un doppio tocco per sbaglio può caricare uno stato vecchio |
+| Quick Save/Load (solo versione Pro) | spento: un doppio tocco per sbaglio può caricare uno stato vecchio |
 | Allow Rewinding | spento: può rallentare il gioco |
 | Enable FF Button | spento; non usare l'avanti veloce mentre il gioco chiede l'ora |
 | Turbo Buttons, Mute Sound | spenti |
 | Force Fullscreen | acceso |
-| Orientation, Opacity, Vibrations | a piacere |
+| Orientation, Vibrations | a piacere |
+| Opacity (solo versione Pro) | a piacere |
 
-**Colori:** sono un po' più spenti che negli altri emulatori. Dipende da Nostalgia, non dal gioco.
+**Colori:** sono un po' più spenti che negli altri emulatori. Dipende da Nostalgia, non dal gioco. Per averli un po' più vivi, nelle impostazioni dello schermo del telefono scegli la modalità colore *Vivace* o *Satura*, se c'è. Se non basta, usa Lemuroid.
 
 **Salvataggio:** salva dal menu START, esci dal gioco e solo dopo chiudi l'app.
 Se importi solo il file `.sav` da un altro emulatore, controlla l'ora in OPZIONI → OROLOGIO.
