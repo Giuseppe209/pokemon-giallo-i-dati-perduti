@@ -15,11 +15,13 @@ ol li::before{content:counter(n);position:absolute;left:14px;top:14px;width:34px
 .t{display:inline-block;padding:1px 10px;border-radius:8px;background:#f4f4f4;color:#08080e;font-weight:700}
 .box{padding:14px 16px;border:2px solid #ffd628;border-radius:12px;margin:16px 0}.ok{border-color:#2f9e5b;background:#14502c}
 details{background:#151c26;border-radius:12px;margin:10px 0;padding:14px 16px}summary{cursor:pointer;font-weight:700}
-.cfr{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}figure{margin:0;border:3px solid #2f9e5b;border-radius:12px;overflow:hidden;background:#151c26}figure.no{border-color:#c43c3c}figure img{display:block;width:100%;height:auto;image-rendering:pixelated}figcaption{padding:10px;font-size:17px;line-height:1.35}
+.cfr{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}.uno{grid-template-columns:1fr}figure{margin:0;border:3px solid #2f9e5b;border-radius:12px;overflow:hidden;background:#151c26}figure.no{border-color:#c43c3c}figure img{display:block;width:100%;height:auto;image-rendering:pixelated}figcaption{padding:10px;font-size:17px;line-height:1.35}
 small{color:#aab;font-size:15px}[hidden]{display:none!important}ul{padding-left:22px}li{margin:6px 0}
 </style></head><body><main>
 <h1>Come si gioca, partendo da zero</h1>
 <p>Non serve capirne niente di computer. Fai un passo alla volta.</p>
+
+<p>👀 Hai già il gioco e non sai se è quello nuovo? <a href="#controllo"><b>Controlla qui</b></a>.</p>
 
 <h2>Ti servono 3 cose, tutte e 3</h2>
 <ul>
@@ -148,10 +150,10 @@ small{color:#aab;font-size:15px}[hidden]{display:none!important}ul{padding-left:
 
 <h2 id="controllo">Sto giocando a quello giusto?</h2>
 <p>All'inizio i due giochi sembrano <b>uguali</b>: anche quello nuovo parte con PIKACHU. Hai due modi per capirlo.</p>
-<p><b>1. Appena si accende, guarda l'anno.</b> È la primissima schermata e dura poco:</p>
-<div class="cfr">
-<figure class="si"><img src="anno-giusto.png" width="512" height="384" alt="Prima schermata: 1995-2026"><figcaption>✅ <b>GIUSTO</b><br>C'è scritto <b>2026</b></figcaption></figure>
-<figure class="no"><img src="anno-originale.png" width="512" height="384" alt="Prima schermata: 1995-2000"><figcaption>❌ <b>È quello vecchio</b><br>C'è scritto <b>2000</b></figcaption></figure>
+<p><b>1. Guarda l'anno appena si accende.</b> È la primissima schermata, quella con scritto GAME FREAK, prima di PIKACHU. Dura poco:</p>
+<div class="cfr uno">
+<figure class="si"><img src="anno-giusto.png" width="640" height="576" alt="Prima schermata: 1995-2026"><figcaption>✅ <b>GIUSTO</b><br>C'è scritto <b>2026</b></figcaption></figure>
+<figure class="no"><img src="anno-originale.png" width="640" height="576" alt="Prima schermata: 1995-2000"><figcaption>❌ <b>È quello vecchio</b><br>C'è scritto <b>2000</b></figcaption></figure>
 </div>
 <p><b>2. Scegli NUOVO GIOCO</b> e guarda che cosa compare:</p>
 <div class="cfr">
