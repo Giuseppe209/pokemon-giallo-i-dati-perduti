@@ -21,8 +21,14 @@ h3{font-size:20px;margin:26px 0 8px}.g{padding:1px 8px;border-radius:6px;backgro
 .r{display:grid;grid-template-columns:1fr minmax(0,46%);gap:2px 12px;padding:11px 14px;border-top:1px solid #3a4456;font-size:17px;line-height:1.35;overflow-wrap:anywhere}.r b{text-align:right}.r em{grid-column:1/-1;font-style:normal;font-size:15px;color:#b8c0d0}
 .x{background:#3a3413;box-shadow:inset 5px 0 #ffd628}.x b{color:#ffd628}
 small{color:#aab;font-size:15px}[hidden]{display:none!important}ul{padding-left:22px}li{margin:6px 0}
+.app{padding:16px;border:3px solid #ff5a4d;border-radius:14px;background:#3a1512;margin:16px 0}.app p{margin:8px 0}.app .b{margin:14px 0 4px}
 </style></head><body><main>
 <h1>Come si gioca, partendo da zero</h1>
+<div class="app" id="app" hidden><p><b>⚠️ Fermo! Da qui il gioco non si scarica.</b></p>
+<p>Hai aperto questa pagina dentro un'app, come Instagram. Aprila nel browser vero:</p>
+<p><b>1.</b> Tocca i <b>tre puntini ⋯</b> in alto a destra.<br><b>2.</b> Tocca <b>Apri nel browser esterno</b> (o una scritta simile).</p>
+<p>Non trovi i tre puntini? Copia l'indirizzo e incollalo in <b>Safari</b> o <b>Chrome</b>:</p>
+<button type="button" class="b" id="copia-link">Copia l'indirizzo</button></div>
 <p>Non serve capirne niente di computer. Fai un passo alla volta.</p>
 
 <p>⚙️ Cerchi solo le <b>impostazioni</b>? <a href="#imp-android">Android</a> · <a href="#imp-iphone">iPhone e iPad</a> · <a href="#imp-mac">Mac</a></p>
@@ -256,6 +262,7 @@ small{color:#aab;font-size:15px}[hidden]{display:none!important}ul{padding-left:
 <h2>Qualcosa non va?</h2>
 <details><summary>Dice "Questo file non va bene"</summary><p>Il gioco è in un'altra lingua o è già stato modificato. Serve quello italiano, codice DMG-APSI-ITA.</p></details>
 <details><summary>Il file finisce in .zip</summary><p>Va bene così. Scegli lo .zip nella pagina <a href="../crea/">Crea il tuo gioco</a>: lo apre lei e ti dà il gioco nuovo già pronto, in .gbc.</p></details>
+<details><summary>Il download non parte</summary><p>Forse hai aperto la pagina da Instagram o da un'altra app. Tocca <b>⋯</b> in alto a destra, scegli <b>Apri nel browser esterno</b> e rifai il passo "Crea il gioco".</p></details>
 <details><summary>Non trovo il gioco che ho scaricato</summary><p>È quasi sempre nella cartella <b>Download</b>. Si chiama <b>Pokemon Giallo - I DATI PERDUTI</b>.</p></details>
 <details><summary>Lemuroid non mostra il gioco</summary><p>Controlla che il file sia dentro la cartella <b>Giochi</b> e che in Lemuroid tu abbia scelto proprio quella.</p></details>
 <details><summary>Si apre il Pokémon Giallo normale</summary><p>All'inizio sembrano uguali. <a href="#controllo">Ecco come capire se è quello giusto</a>.</p></details>
@@ -274,4 +281,9 @@ document.querySelectorAll('a[href^="#imp-"]').forEach(a=>a.addEventListener('cli
 const u=navigator.userAgent,h=location.hash.slice(1).replace('imp-','');
 scegli(N.includes(h)?h:/Android/.test(u)?'android':/iPhone|iPad/.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1)?'iphone':/Windows/.test(u)?'windows':/Macintosh/.test(u)?'mac':'');
 if(/^#imp-/.test(location.hash))document.getElementById(location.hash.slice(1))?.scrollIntoView();
+// dentro le app dei social (Instagram, Facebook, TikTok, Threads) il download non parte: avviso
+if(/Instagram|FBAN|FBAV|FB_IAB|Barcelona|musical_ly|BytedanceWebview|TikTok|trill/i.test(navigator.userAgent)){
+  const A=document.getElementById('app'),K=document.getElementById('copia-link'),I=location.origin+location.pathname;A.hidden=false;
+  K.addEventListener('click',async()=>{let ok=false;try{await navigator.clipboard.writeText(I);ok=true}catch(_){const t=document.createElement('textarea');t.value=I;document.body.append(t);t.select();try{ok=document.execCommand('copy')}catch(_){}t.remove()}
+    if(ok)K.textContent='Copiato! Ora incollalo nel browser';else prompt('Tieni premuto e copia:',I)})}
 </script></body></html>
