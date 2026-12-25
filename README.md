@@ -32,6 +32,13 @@ La Kanto che conosci, più fluida e più viva. E dopo la LEGA, un'avventura mai 
 
 ## Novità
 
+### Versione 1.0.1 – 25 dicembre 2026
+Due correzioni. Storia, testi e lotte non cambiano.
+- Isola del vulcano: se arrivavi in BICI, BLAINE poteva non uscire di casa. Ora esce.
+- Quando riprendevi PIKACHU dal BOX poteva comparire sopra il PC o fuori dalla stanza. Ora parte da dove sei tu.
+
+**Hai già la 1.0?** Salva dal menu START, crea il gioco nuovo partendo dalla ROM **originale**, dagli lo stesso nome di prima e scegli CONTINUA: la partita resta.
+
 ### La storia continua
 - Dopo la LEGA il gioco non finisce: comincia una nuova avventura, in più atti e capitoli.
 - Luoghi mai esplorati e mappe nuove, anche a Kanto.
@@ -242,13 +249,13 @@ Controlla i codici qui sotto: quelli della tua ROM devono essere uguali a quelli
 ### Versione e codici di controllo
 
 <!-- CHECKSUM:INIZIO -->
-**Versione 1.0** – file della patch: `pokemon-giallo-i-dati-perduti-v1.0.bps`
+**Versione 1.0.1** – file della patch: `pokemon-giallo-i-dati-perduti-v1.0.1.bps`
 
 | File | Grandezza | CRC32 | MD5 | SHA-1 |
 |---|---|---|---|---|
 | ROM di partenza (Pokémon Giallo italiano) | 1.048.576 byte | `8B56FE33` | `3343ceca5dd6586e4774609526167d55` | `05bb8e99f24d498613930949730afa8024e77d08` |
-| Gioco finito, dopo la patch | 2.097.152 byte | `28D60B7D` | `6cec4f31bb524586bf0eb4a94c42c350` | `7155e0dbeb0d53c6d82197555890a5ccb7decfa2` |
-| Patch | 926.404 byte | `2144DF1C` | `4fab438042b9fed8cfa3bc9a83a5c767` | `39b471c99e4fdfe9fc129697f3ee8a48b2456914` |
+| Gioco finito, dopo la patch | 2.097.152 byte | `ECA135B4` | `a12ad500981f70186fb10f9365a48ca3` | `2dde8ec6d90b9dd15eb19d2e22cb33c6b1b0cef4` |
+| Patch | 926.423 byte | `2144DF1C` | `68430c822008db94bdccae01725b5c3e` | `75fa66833ed77d228a591e3f99ce1e4e952243f1` |
 <!-- CHECKSUM:FINE -->
 
 ---
