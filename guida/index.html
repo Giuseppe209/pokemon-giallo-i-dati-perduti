@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Come si gioca, da zero – I DATI PERDUTI</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#08080e;color:#f4f4f4;font:19px/1.55 system-ui,sans-serif}
+main{max-width:600px;margin:0 auto;padding:28px 18px 60px}h1{font-size:30px;line-height:1.2;margin:0 0 8px;color:#ffd628}
+h2{font-size:24px;line-height:1.25;margin:38px 0 10px;color:#ffd628}p{margin:12px 0}a{color:#94c8c8}
+.b{display:block;width:100%;padding:18px;margin:16px 0;border:0;border-radius:14px;background:#ffd628;color:#08080e;font:700 20px/1.3 system-ui,sans-serif;text-align:center;text-decoration:none}
+.scelta{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
+.scelta button{padding:20px 8px;border:3px solid #3a4456;border-radius:14px;background:#1b2430;color:#fff;font:700 19px system-ui,sans-serif;cursor:pointer}
+.scelta button span{display:block;font-size:34px;line-height:1.3}.scelta button[aria-pressed=true]{border-color:#ffd628;background:#3a3413}
+:focus-visible{outline:4px solid #94c8c8;outline-offset:2px}
+ol{list-style:none;margin:14px 0;padding:0;counter-reset:n}ol li{counter-increment:n;position:relative;margin:12px 0;padding:14px 14px 14px 62px;background:#151c26;border-radius:14px;min-height:60px}
+ol li::before{content:counter(n);position:absolute;left:14px;top:14px;width:34px;height:34px;border-radius:50%;background:#ffd628;color:#08080e;font-weight:800;text-align:center;line-height:34px}
+.t{display:inline-block;padding:1px 10px;border-radius:8px;background:#f4f4f4;color:#08080e;font-weight:700}
+.box{padding:14px 16px;border:2px solid #ffd628;border-radius:12px;margin:16px 0}.ok{border-color:#2f9e5b;background:#14502c}
+details{background:#151c26;border-radius:12px;margin:10px 0;padding:14px 16px}summary{cursor:pointer;font-weight:700}
+small{color:#aab;font-size:15px}[hidden]{display:none!important}ul{padding-left:22px}li{margin:6px 0}
+</style></head><body><main>
+<h1>Come si gioca, partendo da zero</h1>
+<p>Non serve capirne niente di computer. Fai un passo alla volta.</p>
+
+<h2>Ti servono 3 cose, tutte e 3</h2>
+<ul>
+<li>🕹️ <b>L'emulatore:</b> un'app gratuita che trasforma il telefono o il computer in un Game Boy.</li>
+<li>📀 <b>Il tuo Pokémon Giallo italiano:</b> il file copiato dalla tua cartuccia. <a href="#cartuccia">Quale serve?</a></li>
+<li>⭐ <b>Il gioco nuovo:</b> lo crei tu in due tocchi. Te lo spiego qui sotto.</li>
+</ul>
+
+<h2 id="scegli">Che cosa usi?</h2>
+<div class="scelta">
+<button type="button" data-v="android"><span>📱</span>Android</button>
+<button type="button" data-v="iphone"><span>🍎</span>iPhone o iPad</button>
+<button type="button" data-v="windows"><span>💻</span>Windows</button>
+<button type="button" data-v="mac"><span>🖥️</span>Mac</button>
+</div>
+<p><small>Samsung, Xiaomi, Oppo, Motorola, Google e simili sono tutti <b>Android</b>.</small></p>
+
+<section id="android">
+<h2>📱 Android · 1. Scarica l'emulatore</h2>
+<ol>
+<li>Tocca il pulsante giallo qui sotto. Si apre il <b>Play Store</b>, sulla pagina di <b>Lemuroid</b>.</li>
+<li>Tocca <span class="t">Installa</span> e aspetta che finisca. <b>Non aprirlo ancora.</b></li>
+</ol>
+<a class="b" href="https://play.google.com/store/apps/details?id=com.swordfish.lemuroid">Scarica Lemuroid (gratis)</a>
+<h2>📱 Android · 2. Crea il gioco</h2>
+<ol>
+<li>Tocca il pulsante giallo qui sotto.</li>
+<li>Tocca <span class="t">1. Scegli Pokémon Giallo</span> e scegli il tuo file.</li>
+<li>Quando leggi <b>Pronto!</b>, tocca <span class="t">2. Scarica il gioco nuovo</span>.</li>
+<li>Torna qui.</li>
+</ol>
+<a class="b" href="../crea/">Crea il tuo gioco</a>
+<h2>📱 Android · 3. Mettilo in una cartella</h2>
+<ol>
+<li>Apri l'app dei file del telefono. Si chiama <b>File</b>, <b>Files</b> o <b>Archivio</b>.</li>
+<li>Entra in <b>Memoria interna</b> e crea una <b>nuova cartella</b>. Chiamala <b>Giochi</b>.</li>
+<li>Vai in <b>Download</b>. Tieni premuto su <b>Pokemon Giallo - I DATI PERDUTI</b> finché si seleziona.</li>
+<li>Tocca <span class="t">Sposta</span>, scegli la cartella <b>Giochi</b> e conferma.</li>
+</ol>
+<h2>📱 Android · 4. Gioca</h2>
+<ol>
+<li>Apri <b>Lemuroid</b>.</li>
+<li>Quando ti chiede la cartella dei giochi, scegli <b>Giochi</b> e conferma.</li>
+<li>Aspetta qualche secondo: compare il gioco. Toccalo.</li>
+</ol>
+</section>
+
+<section id="iphone">
+<h2>🍎 iPhone · 1. Scarica l'emulatore</h2>
+<ol>
+<li>Tocca il pulsante giallo qui sotto. Si apre l'<b>App Store</b>, sulla pagina di <b>SameBoy</b>.</li>
+<li>Tocca <span class="t">Ottieni</span> e aspetta che finisca. È gratis: non devi comprare niente.</li>
+</ol>
+<a class="b" href="https://apps.apple.com/it/app/sameboy/id6496971295">Scarica SameBoy (gratis)</a>
+<h2>🍎 iPhone · 2. Crea il gioco</h2>
+<ol>
+<li>Tocca il pulsante giallo qui sotto. Meglio se usi <b>Safari</b>.</li>
+<li>Tocca <span class="t">1. Scegli Pokémon Giallo</span>, poi <b>Scegli file</b>, e scegli il tuo file.</li>
+<li>Quando leggi <b>Pronto!</b>, tocca <span class="t">2. Scarica il gioco nuovo</span>. Se ti chiede conferma, tocca <span class="t">Scarica</span>.</li>
+<li>Torna qui.</li>
+</ol>
+<a class="b" href="../crea/">Crea il tuo gioco</a>
+<h2>🍎 iPhone · 3. Gioca</h2>
+<ol>
+<li>Apri <b>SameBoy</b>: vedi un Game Boy.</li>
+<li>Tocca lo <b>schermo</b> del Game Boy, poi <span class="t">Library</span>. Vuol dire "i miei giochi".</li>
+<li>Tocca <span class="t">Import ROM files</span>. Vuol dire "aggiungi un gioco".</li>
+<li>Scegli <b>Pokemon Giallo - I DATI PERDUTI</b>. È nella cartella <b>Download</b>.</li>
+<li>Tocca il gioco nell'elenco.</li>
+</ol>
+</section>
+
+<section id="windows">
+<h2>💻 Windows · 1. Scarica l'emulatore</h2>
+<ol>
+<li>Clicca il pulsante giallo qui sotto. Si apre il sito di <b>SameBoy</b>.</li>
+<li>Clicca il <b>primo</b> <span class="t">Download for Windows</span>, quello più in alto.</li>
+<li>Apri la cartella <b>Download</b> del computer. Clicca col tasto <b>destro</b> sul file di SameBoy.</li>
+<li>Clicca <span class="t">Estrai tutto</span>, poi <span class="t">Estrai</span>.</li>
+</ol>
+<a class="b" href="https://sameboy.github.io/downloads/">Scarica SameBoy (gratis)</a>
+<h2>💻 Windows · 2. Crea il gioco</h2>
+<ol>
+<li>Clicca il pulsante giallo qui sotto.</li>
+<li>Clicca <span class="t">1. Scegli Pokémon Giallo</span> e scegli il tuo file.</li>
+<li>Quando leggi <b>Pronto!</b>, clicca <span class="t">2. Scarica il gioco nuovo</span>.</li>
+</ol>
+<a class="b" href="../crea/">Crea il tuo gioco</a>
+<h2>💻 Windows · 3. Gioca</h2>
+<ol>
+<li>Apri la cartella estratta e fai doppio clic su <b>sameboy</b>.</li>
+<li>Se compare <b>PC protetto da Windows</b> e lo hai preso dal sito qui sopra, clicca <b>Ulteriori informazioni</b>, poi <b>Esegui comunque</b>.</li>
+<li>Apri la cartella <b>Download</b> e <b>trascina</b> <b>Pokemon Giallo - I DATI PERDUTI</b> dentro la finestra di SameBoy.</li>
+</ol>
+<p class="box"><b>Tasti:</b> frecce = ti muovi · <b>X</b> = A · <b>Z</b> = B · <b>Invio</b> = START</p>
+</section>
+
+<section id="mac">
+<h2>🖥️ Mac · 1. Scarica l'emulatore</h2>
+<ol>
+<li>Clicca il pulsante giallo qui sotto. Si apre il sito di <b>SameBoy</b>.</li>
+<li>Clicca il <b>primo</b> <span class="t">Download for macOS</span>, quello più in alto.</li>
+<li>Apri la cartella <b>Download</b>. Se vedi un file .zip, fai doppio clic: compare <b>SameBoy</b>.</li>
+<li>Trascina SameBoy nella cartella <b>Applicazioni</b>.</li>
+</ol>
+<a class="b" href="https://sameboy.github.io/downloads/">Scarica SameBoy (gratis)</a>
+<h2>🖥️ Mac · 2. Crea il gioco</h2>
+<ol>
+<li>Clicca il pulsante giallo qui sotto.</li>
+<li>Clicca <span class="t">1. Scegli Pokémon Giallo</span> e scegli il tuo file.</li>
+<li>Quando leggi <b>Pronto!</b>, clicca <span class="t">2. Scarica il gioco nuovo</span>.</li>
+</ol>
+<a class="b" href="../crea/">Crea il tuo gioco</a>
+<h2>🖥️ Mac · 3. Gioca</h2>
+<ol>
+<li>Apri <b>SameBoy</b>. Se il Mac chiede se sei sicuro, clicca <span class="t">Apri</span>.</li>
+<li>In alto clicca <b>File</b>, poi <b>Open</b>.</li>
+<li>Scegli <b>Pokemon Giallo - I DATI PERDUTI</b>. È nella cartella <b>Download</b>.</li>
+</ol>
+</section>
+
+<div id="fine">
+<p class="box ok">✅ <b>Fatto, stai giocando!</b><br>Il gioco ti chiede l'ora: metti quella vera. Poi scegli <b>NUOVO GIOCO</b>.</p>
+<p class="box">💾 <b>Per salvare:</b> premi <b>START</b>, scegli <b>SALVA</b>, poi <b>SÌ</b>. Fallo spesso e sempre prima di chiudere.</p>
+</div>
+
+<h2 id="cartuccia">Quale Pokémon Giallo serve?</h2>
+<p class="box"><b>⚠️ Solo quello italiano!</b><br>Pokémon Versione Gialla – Speciale Edizione Pikachu<br>Codice sulla cartuccia: <b style="white-space:nowrap">DMG-APSI-ITA</b></p>
+<p>Ti serve il file della tua cartuccia, che finisce in <b>.gbc</b> o <b>.gb</b>. Il gioco originale è di Nintendo: noi non possiamo dartelo.</p>
+
+<h2>Qualcosa non va?</h2>
+<details><summary>Dice "Questo file non va bene"</summary><p>Il gioco è in un'altra lingua o è già stato modificato. Serve quello italiano, codice DMG-APSI-ITA.</p></details>
+<details><summary>Il file finisce in .zip</summary><p>È un pacchetto chiuso. Aprilo toccandolo (su Windows: tasto destro, <b>Estrai tutto</b>) e usa il file .gbc o .gb che c'è dentro.</p></details>
+<details><summary>Non trovo il gioco che ho scaricato</summary><p>È quasi sempre nella cartella <b>Download</b>. Si chiama <b>Pokemon Giallo - I DATI PERDUTI</b>.</p></details>
+<details><summary>Lemuroid non mostra il gioco</summary><p>Controlla che il file sia dentro la cartella <b>Giochi</b> e che in Lemuroid tu abbia scelto proprio quella.</p></details>
+<details><summary>Si apre il Pokémon Giallo normale</summary><p>Hai aperto quello originale. Apri <b>Pokemon Giallo - I DATI PERDUTI</b>.</p></details>
+<details><summary>Chi si muove lascia una scia</summary><p>Nelle impostazioni dell'emulatore spegni <b>Frame Blending</b>.</p></details>
+<p>Non hai risolto? <a href="https://github.com/Giuseppe209/pokemon-giallo-i-dati-perduti/issues">Scrivici qui</a>: dicci che telefono o computer usi e a che passo sei fermo.</p>
+<p><small>Usi Linux o un altro emulatore? Leggi la <a href="https://github.com/Giuseppe209/pokemon-giallo-i-dati-perduti/blob/main/GUIDA_EMULATORI.md">guida agli emulatori</a>. Su un telefono diverso alcune scritte possono cambiare un po'.</small></p>
+<p><small>Mod amatoriale gratuita e non ufficiale. Non è legata a Nintendo, Game Freak, Creatures o The Pokémon Company.</small></p>
+</main><script>
+const N=['android','iphone','windows','mac'],B=[...document.querySelectorAll('[data-v]')];
+function scegli(v,vai){N.forEach(n=>document.getElementById(n).hidden=n!=v);document.getElementById('fine').hidden=!v;B.forEach(b=>b.setAttribute('aria-pressed',b.dataset.v==v));if(vai)document.getElementById(v).scrollIntoView({behavior:'smooth'})}
+B.forEach(b=>b.addEventListener('click',()=>{history.replaceState(null,'','#'+b.dataset.v);scegli(b.dataset.v,true)}));
+const u=navigator.userAgent,h=location.hash.slice(1);
+scegli(N.includes(h)?h:/Android/.test(u)?'android':/iPhone|iPad/.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1)?'iphone':/Windows/.test(u)?'windows':/Macintosh/.test(u)?'mac':'');
+</script></body></html>
