@@ -41,7 +41,7 @@ Sito: [sameboy.github.io](https://sameboy.github.io)
 | Graphic Options | **Frame Blending** | **Disabled** (di serie è *Accurate*: è lui che sfoca il movimento) |
 | Graphic Options | Scaling Mode | Retain Integer Factor, per pixel tutti uguali |
 | Graphic Options | Scaling Filter | Nearest Neighbor, per un'immagine nitida |
-| Graphic Options | Color Correction | Modern - Balanced, oppure Disabled per colori più accesi |
+| Graphic Options | **Color Correction** | **Modern - Boost Contrast**, per colori più vivi |
 | Emulation Options | Emulated Model | Pick Automatically, oppure Game Boy Color |
 | Emulation Options | Real Time Clock | **Sync to System Clock** |
 
@@ -102,6 +102,10 @@ Vanno bene anche i core **mGBA** e **SameBoy**.
 
 **Impostazione importante:** lascia acceso **Autosave state** (salvataggio automatico dello stato). In italiano si chiama *Salvataggio automatico stato*. Se lo spegni, l'orologio si perde a ogni chiusura.
 
+**Immagine nitida:** nelle impostazioni dell'app (ingranaggio), non nel menu del gioco, metti *Filtro schermo* su **Nitido**.
+
+**Movimento a scatti:** se il telefono ha lo schermo a 90, 120 o 144 Hz, mettilo a **60 Hz** nelle impostazioni del telefono.
+
 **Tutte le impostazioni, una per una:** [guida per Android](https://giuseppe209.github.io/pokemon-giallo-i-dati-perduti/guida/#imp-android).
 Esci dal gioco usando il menu di Lemuroid, non chiudendo l'app di colpo.
 
@@ -112,6 +116,7 @@ Dall'[App Store](https://apps.apple.com/it/app/sameboy/id6496971295).
 
 **Impostazioni:**
 - **Video → Frame Blending: Disabled**
+- **Video → Color Correction: Modern – Boost contrast**, per colori più vivi
 - **Audio → Enable Audio: Always**, così senti la musica anche con l'iPhone in silenzioso
 - **Emulation → Real Time Clock Emulation: Sync to System Clock**
 
