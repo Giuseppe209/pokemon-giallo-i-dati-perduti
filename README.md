@@ -341,7 +341,7 @@ qualche piccolo difetto può essere sfuggito. Se ne trovi uno, mi scuso e ti chi
 - Guide del wiki pret: **dannye**, **Mord**, **YakiNeen**, **Vortyne**, **RainbowMetalPigeon**.
 
 **Grafica**
-- **Davide Canani** ("Pokémon Dreams"): sprite frontali dei +34 ???
+- **Davide Canani** ("Pokémon Dreams", su Reddit [u/HexTheSpriter](https://www.reddit.com/user/HexTheSpriter/)): sprite frontali dei +34 ???
 - **Sandingo** ("Pokémon Beyond Red and Blue"): icone dei +34 ???
 - Icone del set MiniDex: **Chamber**, **Soloo993**, **Blue Emerald**, **Lake**, **Neslug**, **Pikachu25**.
 - Grafica, sprite, animazioni e testi italiani di Pokémon Oro, Argento e Cristallo: **GAME FREAK**.

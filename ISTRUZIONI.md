@@ -143,7 +143,7 @@ Se è quello vecchio, apri **Pokemon Giallo - I DATI PERDUTI.gbc**.
 | Che cosa succede | Che cosa fare |
 |---|---|
 | La pagina dice **"Questo file non va bene"** | Il gioco è in un'altra lingua o è già stato modificato. Serve quello italiano, mai toccato: sulla cartuccia c'è scritto **DMG-APSI-ITA** |
-| La pagina dice che è un file **.zip** | Aprilo (estrai) e scegli il file `.gbc` o `.gb` che c'è dentro |
+| La pagina dice che è un file **.zip** | Ricarica la pagina: adesso lo apre da sola. Se ha una password, aprilo tu e scegli il file `.gbc` o `.gb` che c'è dentro |
 | La pagina dice **"Qualcosa è andato storto"** | Controlla la connessione, ricarica la pagina e riprova |
 | Sembra il gioco vecchio | All'inizio sono uguali: [controlla così](#sto-giocando-a-quello-giusto) |
 | Dice che il gioco è solo per **Game Boy Color** | Nelle impostazioni dell'emulatore scegli **Game Boy Color** o **Automatico** |

@@ -47,7 +47,7 @@ Sito: [sameboy.github.io](https://sameboy.github.io)
 
 **Tasti di serie:** frecce per muoversi, **X** = A, **Z** = B, **Invio** = START, **Backspace** = SELECT. Si cambiano in *Control Options*.
 
-Su Mac le stesse voci sono nelle impostazioni dell'app, con una disposizione diversa.
+Su Mac le stesse voci sono nelle impostazioni dell'app, con una disposizione diversa: [guida per Mac](https://giuseppe209.github.io/pokemon-giallo-i-dati-perduti/guida/#imp-mac).
 
 ### mGBA (PC)
 Sito: [mgba.io](https://mgba.io)
@@ -100,7 +100,9 @@ Vanno bene anche i core **mGBA** e **SameBoy**.
 ### Lemuroid (Android)
 È il più semplice: scegli la cartella dove hai messo il file `.gbc` e il gioco compare nell'elenco.
 
-**Impostazione importante:** lascia acceso **Autosave state** (salvataggio automatico dello stato). Se lo spegni, l'orologio si perde a ogni chiusura.
+**Impostazione importante:** lascia acceso **Autosave state** (salvataggio automatico dello stato). In italiano si chiama *Salvataggio automatico stato*. Se lo spegni, l'orologio si perde a ogni chiusura.
+
+**Tutte le impostazioni, una per una:** [guida per Android](https://giuseppe209.github.io/pokemon-giallo-i-dati-perduti/guida/#imp-android).
 Esci dal gioco usando il menu di Lemuroid, non chiudendo l'app di colpo.
 
 ### SameBoy (iPhone e iPad)
@@ -110,7 +112,10 @@ Dall'[App Store](https://apps.apple.com/it/app/sameboy/id6496971295).
 
 **Impostazioni:**
 - **Video → Frame Blending: Disabled**
+- **Audio → Enable Audio: Always**, così senti la musica anche con l'iPhone in silenzioso
 - **Emulation → Real Time Clock Emulation: Sync to System Clock**
+
+**Tutte le impostazioni, una per una:** [guida per iPhone e iPad](https://giuseppe209.github.io/pokemon-giallo-i-dati-perduti/guida/#imp-iphone).
 
 ### Delta (iPhone e iPad)
 Dall'App Store. Importa il file `.gbc` con il pulsante **+**.
