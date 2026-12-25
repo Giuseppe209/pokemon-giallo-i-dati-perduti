@@ -1,0 +1,40 @@
+name: Ho trovato un bug
+description: Qualcosa nel gioco non funziona
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: cosa
+    attributes:
+      label: Che cosa è successo?
+      description: Scrivilo con parole tue. Se puoi, trascina qui una foto o un video.
+    validations:
+      required: true
+  - type: input
+    id: dove
+    attributes:
+      label: Dove eri nel gioco?
+      placeholder: "Esempio: AZZURROPOLI, dentro la PALESTRA"
+    validations:
+      required: true
+  - type: input
+    id: emulatore
+    attributes:
+      label: Con che cosa giochi?
+      placeholder: "Esempio: Lemuroid su Android"
+    validations:
+      required: true
+  - type: input
+    id: versione
+    attributes:
+      label: Quale versione della mod?
+      placeholder: "Esempio: 1.0"
+  - type: dropdown
+    id: ancora
+    attributes:
+      label: Succede ancora se riprovi?
+      options:
+        - Sì, sempre
+        - A volte
+        - No, solo una volta
+        - Non ho riprovato
