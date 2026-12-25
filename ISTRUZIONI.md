@@ -17,7 +17,7 @@ Non serve essere esperti: segui i numeri, uno alla volta.
 
 È uguale su telefono e computer.
 
-**Ti serve** il tuo file di **Pokémon Giallo in italiano**, che finisce in `.gbc` o `.gb`. Si ricava dalla propria cartuccia: noi non possiamo dartelo.
+**Devi procurarti tu** una copia di **Pokémon Giallo in italiano**: senza, non puoi continuare. Il file può finire in `.gbc`, `.gb` o `.zip`, non ha importanza. Si ricava dalla propria cartuccia: noi non possiamo dartelo.
 
 > ### ⚠️ Importantissimo: deve essere quello ITALIANO
 > **Pokémon Versione Gialla – Speciale Edizione Pikachu**
