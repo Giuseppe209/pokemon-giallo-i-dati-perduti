@@ -8,7 +8,7 @@ Ti serve il gioco già pronto, cioè la tua ROM con la patch applicata: vedi le 
 | Dove giochi | Consigliato | In alternativa |
 |---|---|---|
 | **PC** (Windows, Mac, Linux) | [SameBoy](#sameboy-pc) | [mGBA](#mgba-pc), [VisualBoyAdvance-M](#visualboyadvance-m-pc) |
-| **Android** | [RetroArch con Gambatte](#retroarch-android-iphone-pc) | [Lemuroid](#lemuroid-android) |
+| **Android** | [RetroArch con Gambatte](#retroarch-android-iphone-pc) | [Lemuroid](#lemuroid-android), [Nostalgia.GBC](#nostalgiagbc-android) |
 | **iPhone e iPad** | [SameBoy](#sameboy-iphone-e-ipad) | [RetroArch](#retroarch-android-iphone-pc), [Delta](#delta-iphone-e-ipad) |
 
 Le prove sono state fatte su computer. Per i telefoni sono stati provati i motori delle app (Gambatte, mGBA, SameBoy), non le app su un telefono vero.
@@ -108,6 +108,29 @@ Vanno bene anche i core **mGBA** e **SameBoy**.
 
 **Tutte le impostazioni, una per una:** [guida per Android](https://giuseppe209.github.io/pokemon-giallo-i-dati-perduti/guida/#imp-android).
 Esci dal gioco usando il menu di Lemuroid, non chiudendo l'app di colpo.
+
+### Nostalgia.GBC (Android)
+Dal [Play Store](https://play.google.com/store/apps/details?id=com.nostalgiaemulators.gbclite). È un'app in più: se parti da zero, meglio Lemuroid.
+
+**Cosa è stato provato:** il gioco sul motore di [NostalgiaLite](https://github.com/huzongyao/NostalgiaLite), un progetto derivato da Nostalgia, non sull'app vera. Grafica, salvataggio e orologio sono risultati a posto. I nomi qui sotto vengono da quel progetto: nell'app possono cambiare un po' o mancare.
+
+**Impostazioni:** *Preferences → General Preferences*.
+
+| Voce | Valore |
+|---|---|
+| **Emulation Quality** | **High**. Con Low e Medium lo schermo si aggiorna meno spesso e il movimento può andare a scatti. Se con High il gioco rallenta, usa Medium |
+| **Load Battery Saves**, **Save Battery Saves** | **accesi**: sono i salvataggi del gioco |
+| **Quick Save/Load** | **spento**: un doppio tocco per sbaglio può caricare uno stato vecchio |
+| Allow Rewinding | spento: può rallentare il gioco |
+| Enable FF Button | spento; non usare l'avanti veloce mentre il gioco chiede l'ora |
+| Turbo Buttons, Mute Sound | spenti |
+| Force Fullscreen | acceso |
+| Orientation, Opacity, Vibrations | a piacere |
+
+**Colori:** sono un po' più spenti che negli altri emulatori. Dipende da Nostalgia, non dal gioco.
+
+**Salvataggio:** salva dal menu START, esci dal gioco e solo dopo chiudi l'app.
+Se importi solo il file `.sav` da un altro emulatore, controlla l'ora in OPZIONI → OROLOGIO.
 
 ### SameBoy (iPhone e iPad)
 Dall'[App Store](https://apps.apple.com/it/app/sameboy/id6496971295).
