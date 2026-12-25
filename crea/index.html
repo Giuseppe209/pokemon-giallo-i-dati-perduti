@@ -14,7 +14,7 @@ h2{font-size:24px;line-height:1.25;margin:34px 0 8px;color:#ffd628}
 small{color:#aab;font-size:15px}a{color:#94c8c8}a.b{color:#08080e}
 </style></head><body><main>
 <h1>Crea il tuo gioco</h1>
-<p>Scegli il <b>tuo</b> file di <b>Pokémon Giallo in italiano</b> (finisce in <b>.gbc</b> o <b>.gb</b>). Al resto pensa questa pagina.</p>
+<p>Scegli il <b>tuo</b> file di <b>Pokémon Giallo in italiano</b> (finisce in <b>.gbc</b> o <b>.gb</b>). Va bene anche dentro uno <b>.zip</b>: lo apro io. Al resto pensa questa pagina.</p>
 <p class="ita"><b>⚠️ Solo quello italiano!</b><br>Pokémon Versione Gialla – Speciale Edizione Pikachu<br>Codice sulla cartuccia: <b style="white-space:nowrap">DMG-APSI-ITA</b></p>
 <input type="file" id="rom"><label class="b" for="rom">1. Scegli Pokémon Giallo</label>
 <div id="esito" role="status" aria-live="polite" hidden></div>
@@ -51,14 +51,45 @@ function applica(P,S){
     if(k==0)while(l--){O[o]=S[o];o++}else if(k==1)while(l--)O[o++]=P[i++];
     else if(k==2){a+=seg();while(l--)O[o++]=S[a++]}else{b+=seg();while(l--)O[o++]=O[b++]}}
   return O}
+// zip aperto qui, senza inviare niente: prende il Pokémon Giallo che c'è dentro
+function sgonfia(D,N){
+  const O=new Uint8Array(N);let p=0,o=0,h=0,q=0;
+  const B=n=>{while(q<n){if(p>=D.length)throw 0;h|=D[p++]<<q;q+=8}const v=h&(1<<n)-1;h>>>=n;q-=n;return v};
+  const T=L=>{const c=new Uint16Array(16),f=new Uint16Array(17),s=[];for(const l of L)c[l]++;c[0]=0;for(let i=1;i<16;i++)f[i+1]=f[i]+c[i];L.forEach((l,i)=>{if(l)s[f[l]++]=i});return{c,s}};
+  const Y=t=>{let k=0,f=0,i=0;for(let l=1;l<16;l++){k|=B(1);const c=t.c[l];if(k-c<f)return t.s[i+k-f];i+=c;f=f+c<<1;k<<=1}throw 0};
+  const LB=[3,4,5,6,7,8,9,10,11,13,15,17,19,23,27,31,35,43,51,59,67,83,99,115,131,163,195,227,258],LE=[0,0,0,0,0,0,0,0,1,1,1,1,2,2,2,2,3,3,3,3,4,4,4,4,5,5,5,5,0];
+  const DB=[1,2,3,4,5,7,9,13,17,25,33,49,65,97,129,193,257,385,513,769,1025,1537,2049,3073,4097,6145,8193,12289,16385,24577];
+  for(let fine=0;!fine;){fine=B(1);const t=B(2);
+    if(t==0){h=q=0;const l=D[p]|D[p+1]<<8;p+=4;if(p+l>D.length||o+l>N)throw 0;O.set(D.subarray(p,p+l),o);p+=l;o+=l;continue}
+    if(t==3)throw 0;let a,b;
+    if(t==1){a=T(Array.from({length:288},(_,i)=>i<144?8:i<256?9:i<280?7:8));b=T(Array(30).fill(5))}
+    else{const nl=B(5)+257,nd=B(5)+1,nc=B(4)+4,c=Array(19).fill(0),L=[];for(let i=0;i<nc;i++)c[[16,17,18,0,8,7,9,6,10,5,11,4,12,3,13,2,14,1,15][i]]=B(3);const w=T(c);
+      while(L.length<nl+nd){const y=Y(w);if(y<16)L.push(y);else{const v=y==16?L[L.length-1]:0;let r=y==16?3+B(2):y==17?3+B(3):11+B(7);while(r--)L.push(v)}}
+      a=T(L.slice(0,nl));b=T(L.slice(nl,nl+nd))}
+    for(;;){const y=Y(a);if(y==256)break;if(y<256){if(o>=N)throw 0;O[o++]=y;continue}
+      let l=LB[y-257]+B(LE[y-257]);const d=Y(b),z=DB[d]+B(d<4?0:(d>>1)-1);if(z>o||o+l>N)throw 0;while(l--){O[o]=O[o-z];o++}}}
+  if(o!=N)throw 0;return O}
+function apriZip(Z,buoni){
+  const u16=i=>Z[i]|Z[i+1]<<8;let e=Z.length-22;while(e>=0&&u32(Z,e)!=0x06054b50)e--;if(e<0)throw 0;
+  let i=u32(Z,e+16);const V=[];
+  for(let n=u16(e+10);n--&&u32(Z,i)==0x02014b50;i+=46+u16(i+28)+u16(i+30)+u16(i+32)){
+    const nome=new TextDecoder().decode(Z.subarray(i+46,i+46+u16(i+28)));
+    V.push({nome,crc:u32(Z,i+16),chiuso:u16(i+8)&1,modo:u16(i+10),c:u32(Z,i+20),n:u32(Z,i+24),da:u32(Z,i+42)})}
+  const giochi=V.filter(v=>/\.gbc?$/i.test(v.nome)&&!/(^|\/)(__MACOSX\/|\._)/.test(v.nome)),v=buoni.map(k=>V.find(v=>v.crc==k)).find(Boolean)||giochi[0];
+  if(!v)return 'Dentro questo .zip non c\'è nessun gioco .gbc o .gb. Scegli un altro file.';
+  if(v.chiuso)return 'Questo .zip ha una password. Aprilo tu, poi scegli il file .gbc o .gb che c\'è dentro.';
+  if(v.n>8<<20||v.modo!=0&&v.modo!=8)return 'Non riesco ad aprire questo .zip. Aprilo tu, poi scegli il file .gbc o .gb che c\'è dentro.';
+  const s=v.da+30+u16(v.da+26)+u16(v.da+28),D=Z.subarray(s,s+v.c),S=v.modo?sgonfia(D,v.n):D.slice();if(crc(S)!=v.crc)throw 0;return S}
 let url;
 $('rom').addEventListener('change',async e=>{
   const f=e.target.files[0];if(!f)return;$('giu').hidden=$('poi').hidden=true;dico('Un attimo...');
   try{
-    const S=new Uint8Array(await f.arrayBuffer());
-    if(S[0]==0x50&&S[1]==0x4B)return dico('Questo è un file .zip. Aprilo (estrai) e scegli il file .gbc o .gb che c\'è dentro.','no');
+    let S=new Uint8Array(await f.arrayBuffer());
     const r=await fetch('patch.bps',{cache:'no-cache'});if(!r.ok)throw 0;const P=new Uint8Array(await r.arrayBuffer()),z=P.length;
     if(String.fromCharCode(...P.slice(0,4))!='BPS1'||crc(P.subarray(0,z-4))!=u32(P,z-4))throw 0;
+    if(u32(S,0)==0x04034b50){try{S=apriZip(S,[u32(P,z-12),u32(P,z-8)])}catch(_){S='Questo .zip è rovinato o non riesco ad aprirlo. Aprilo tu, poi scegli il file .gbc o .gb che c\'è dentro.'}
+      if(typeof S=='string')return dico(S,'no')}
+    else if(S[0]==0x52&&S[1]==0x61&&S[2]==0x72||S[0]==0x37&&S[1]==0x7A)return dico('Questo è un pacchetto .rar o .7z e non posso aprirlo. Aprilo tu, poi scegli il file .gbc o .gb che c\'è dentro.','no');
     const c=crc(S);
     if(c==u32(P,z-8))return dico('✅ Questo è già il gioco nuovo, quello giusto: puoi giocarci subito!','si');
     if(c!=u32(P,z-12))return dico('Questo file non va bene. Serve Pokémon Giallo in italiano, mai modificato. Sulla cartuccia c\'è scritto DMG-APSI-ITA. In un\'altra lingua non funziona.','no');
