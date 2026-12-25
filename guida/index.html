@@ -15,6 +15,7 @@ ol li::before{content:counter(n);position:absolute;left:14px;top:14px;width:34px
 .t{display:inline-block;padding:1px 10px;border-radius:8px;background:#f4f4f4;color:#08080e;font-weight:700}
 .box{padding:14px 16px;border:2px solid #ffd628;border-radius:12px;margin:16px 0}.ok{border-color:#2f9e5b;background:#14502c}
 details{background:#151c26;border-radius:12px;margin:10px 0;padding:14px 16px}summary{cursor:pointer;font-weight:700}
+.cfr{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}figure{margin:0;border:3px solid #2f9e5b;border-radius:12px;overflow:hidden;background:#151c26}figure.no{border-color:#c43c3c}figure img{display:block;width:100%;height:auto;image-rendering:pixelated}figcaption{padding:10px;font-size:17px;line-height:1.35}
 small{color:#aab;font-size:15px}[hidden]{display:none!important}ul{padding-left:22px}li{margin:6px 0}
 </style></head><body><main>
 <h1>Come si gioca, partendo da zero</h1>
@@ -141,9 +142,17 @@ small{color:#aab;font-size:15px}[hidden]{display:none!important}ul{padding-left:
 </section>
 
 <div id="fine">
-<p class="box ok">✅ <b>Fatto, stai giocando!</b><br>Il gioco ti chiede l'ora: metti quella vera. Poi scegli <b>NUOVO GIOCO</b>.</p>
+<p class="box ok">✅ <b>Fatto!</b><br>Scegli <b>NUOVO GIOCO</b>. Il gioco ti chiede l'ora: metti quella vera.</p>
 <p class="box">💾 <b>Per salvare:</b> premi <b>START</b>, scegli <b>SALVA</b>, poi <b>SÌ</b>. Fallo spesso e sempre prima di chiudere.</p>
 </div>
+
+<h2 id="controllo">Sto giocando a quello giusto?</h2>
+<p>All'inizio i due giochi sembrano <b>uguali</b>: anche quello nuovo parte con PIKACHU. Per capirlo scegli <b>NUOVO GIOCO</b> e guarda che cosa compare:</p>
+<div class="cfr">
+<figure class="si"><img src="giusto.png" width="480" height="432" alt="Schermata arancione REGOLA, che chiede ora, giorno e data"><figcaption>✅ <b>GIUSTO</b><br>Schermata arancione: ti chiede l'ora</figcaption></figure>
+<figure class="no"><img src="originale.png" width="480" height="432" alt="Il PROF.OAK che dà subito il benvenuto"><figcaption>❌ <b>È quello vecchio</b><br>Il PROF.OAK parla subito</figcaption></figure>
+</div>
+<p>Se è quello vecchio, hai aperto il file sbagliato: cerca <b>Pokemon Giallo - I DATI PERDUTI</b>. Se non ce l'hai, <a href="../crea/">crealo qui</a> e ricordati di toccare <b>2. Scarica il gioco nuovo</b>.</p>
 
 <h2 id="cartuccia">Quale Pokémon Giallo serve?</h2>
 <p class="box"><b>⚠️ Solo quello italiano!</b><br>Pokémon Versione Gialla – Speciale Edizione Pikachu<br>Codice sulla cartuccia: <b style="white-space:nowrap">DMG-APSI-ITA</b></p>
@@ -154,7 +163,7 @@ small{color:#aab;font-size:15px}[hidden]{display:none!important}ul{padding-left:
 <details><summary>Il file finisce in .zip</summary><p>È un pacchetto chiuso. Aprilo toccandolo (su Windows: tasto destro, <b>Estrai tutto</b>) e usa il file .gbc o .gb che c'è dentro.</p></details>
 <details><summary>Non trovo il gioco che ho scaricato</summary><p>È quasi sempre nella cartella <b>Download</b>. Si chiama <b>Pokemon Giallo - I DATI PERDUTI</b>.</p></details>
 <details><summary>Lemuroid non mostra il gioco</summary><p>Controlla che il file sia dentro la cartella <b>Giochi</b> e che in Lemuroid tu abbia scelto proprio quella.</p></details>
-<details><summary>Si apre il Pokémon Giallo normale</summary><p>Hai aperto quello originale. Apri <b>Pokemon Giallo - I DATI PERDUTI</b>.</p></details>
+<details><summary>Si apre il Pokémon Giallo normale</summary><p>All'inizio sembrano uguali. <a href="#controllo">Ecco come capire se è quello giusto</a>.</p></details>
 <details><summary>Chi si muove lascia una scia</summary><p>Nelle impostazioni dell'emulatore spegni <b>Frame Blending</b>.</p></details>
 <p>Non hai risolto? <a href="https://github.com/Giuseppe209/pokemon-giallo-i-dati-perduti/issues">Scrivici qui</a>: dicci che telefono o computer usi e a che passo sei fermo.</p>
 <p><small>Usi Linux o un altro emulatore? Leggi la <a href="https://github.com/Giuseppe209/pokemon-giallo-i-dati-perduti/blob/main/GUIDA_EMULATORI.md">guida agli emulatori</a>. Su un telefono diverso alcune scritte possono cambiare un po'.</small></p>
