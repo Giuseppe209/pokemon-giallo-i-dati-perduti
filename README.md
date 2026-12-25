@@ -8,9 +8,9 @@ Una mod amatoriale di Pokémon Giallo, solo per Game Boy Color.
 La Kanto che conosci, più fluida e più viva. E dopo la LEGA, un'avventura mai vista.
 
 > ## 🎮 Disponibile ora, gratis
-> **[👉 Crea il tuo gioco](https://giuseppe209.github.io/pokemon-giallo-i-dati-perduti/crea/)** · **[📖 Come si gioca, passo per passo](ISTRUZIONI.md)** (Android, iPhone, Windows, Mac, Linux)
+> **[👉 Crea il tuo gioco](https://giuseppe209.github.io/pokemon-giallo-i-dati-perduti/crea/)** · **[🔰 Guida da zero](https://giuseppe209.github.io/pokemon-giallo-i-dati-perduti/guida/)** · **[📖 Tutte le istruzioni](ISTRUZIONI.md)** (Android, iPhone, Windows, Mac, Linux)
 >
-> Qui trovi solo la patch: serve la tua copia della **ROM italiana di Pokémon Giallo**. **[Qui](http://www.gbaromspokemon.altervista.org/roms/Pokemon_Giallo.zip)**
+> Qui trovi solo la patch: serve la tua copia della **ROM italiana di Pokémon Giallo**.
 >
 > ⚠️ **Solo quella italiana:** Pokémon Versione Gialla – Speciale Edizione Pikachu, codice sulla cartuccia **DMG-APSI-ITA**. Le altre lingue non funzionano.
 

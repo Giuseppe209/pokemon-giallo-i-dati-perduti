@@ -4,7 +4,10 @@ Non serve essere esperti: segui i numeri, uno alla volta.
 
 **1.** Crei il gioco (due tocchi) → **2.** Lo apri con un'app gratuita → **3.** Giochi!
 
-**Scegli dove vuoi giocare:**
+> ### 🔰 Parti da zero? [Apri la guida facile](https://giuseppe209.github.io/pokemon-giallo-i-dati-perduti/guida/)
+> Tocchi il tuo telefono o computer e vedi solo i passi che servono a te.
+
+**Oppure scegli qui dove vuoi giocare:**
 
 ### 📱 [Android](#android) · 🍎 [iPhone e iPad](#iphone-e-ipad) · 💻 [Windows](#windows) · 🖥️ [Mac](#mac) · 🐧 [Linux](#linux)
 
