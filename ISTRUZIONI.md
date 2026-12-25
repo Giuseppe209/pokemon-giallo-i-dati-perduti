@@ -116,10 +116,12 @@ Ora vai al tuo: [Android](#android) · [iPhone e iPad](#iphone-e-ipad) · [Windo
 
 ## Sto giocando a quello giusto?
 
-All'inizio i due giochi sembrano **uguali**: anche quello nuovo parte con PIKACHU. Scegli **NUOVO GIOCO** e guarda:
+All'inizio i due giochi sembrano **uguali**: anche quello nuovo parte con PIKACHU. Hai due modi per capirlo: l'anno sulla primissima schermata, oppure che cosa compare quando scegli **NUOVO GIOCO**.
 
 | ✅ GIUSTO | ❌ È quello vecchio |
 |---|---|
+| <img src="guida/anno-giusto.png" width="240" alt="Prima schermata: 1995-2026"> | <img src="guida/anno-originale.png" width="240" alt="Prima schermata: 1995-2000"> |
+| Appena si accende c'è scritto **2026** | C'è scritto **2000** |
 | <img src="guida/giusto.png" width="240" alt="Schermata arancione che chiede l'ora"> | <img src="guida/originale.png" width="240" alt="Il PROF.OAK parla subito"> |
 | Schermata arancione: ti chiede l'ora | Il PROF.OAK parla subito |
 
