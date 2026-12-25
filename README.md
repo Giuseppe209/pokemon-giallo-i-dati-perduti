@@ -32,12 +32,17 @@ La Kanto che conosci, più fluida e più viva. E dopo la LEGA, un'avventura mai 
 
 ## Novità
 
+### Versione 1.0.2 – 26 dicembre 2026
+Rivincite più giuste. Storia, mappe e probabilità di cattura non cambiano.
+- **Livelli:** nelle rivincite dopo la LEGA gli avversari seguono la media dei tuoi 3 POKéMON più forti, non più solo il più forte. Con un livello 100 e gli altri a 50, prima arrivavano a 100, ora a 66.
+- **Capipalestra:** dopo la sfida a porte chiuse si risfidano ogni giorno, parlandoci. Tornano disponibili a mezzanotte. Senza orologio, dopo 1-2 ore di gioco.
+
 ### Versione 1.0.1 – 25 dicembre 2026
 Due correzioni. Storia, testi e lotte non cambiano.
 - Isola del vulcano: se arrivavi in BICI, BLAINE poteva non uscire di casa. Ora esce.
 - Quando riprendevi PIKACHU dal BOX poteva comparire sopra il PC o fuori dalla stanza. Ora parte da dove sei tu.
 
-**Hai già la 1.0?** Salva dal menu START, crea il gioco nuovo partendo dalla ROM **originale**, dagli lo stesso nome di prima e scegli CONTINUA: la partita resta.
+**Hai già la 1.0 o la 1.0.1?** Salva dal menu START, crea il gioco nuovo partendo dalla ROM **originale**, dagli lo stesso nome di prima e scegli CONTINUA: la partita resta.
 
 ### La storia continua
 - Dopo la LEGA il gioco non finisce: comincia una nuova avventura, in più atti e capitoli.
@@ -65,8 +70,8 @@ Due correzioni. Storia, testi e lotte non cambiano.
 - **Lotta viva:** in lotta il POKéMON avversario "respira" nei menu, come in Cristallo.
 - **Riavvolgimento VHS:** dopo una sconfitta con un allenatore puoi riprovare la lotta, con un effetto da videocassetta.
 - **Rientro dell'allenatore:** prima del suo ultimo POKéMON l'allenatore rientra in scena e dice una frase; poi parte una musica dedicata.
-- **Rivincite:** dopo la LEGA gli allenatori si risfidano parlandoci. I loro POKéMON salgono al tuo livello (fino al 100) e si evolvono.
-- **Palestre da boss:** dopo la LEGA alcune palestre diventano una sfida unica. Le porte si chiudono e si esce solo dopo averle battute tutte.
+- **Rivincite:** dopo la LEGA gli allenatori si risfidano parlandoci. I loro POKéMON salgono alla media dei tuoi 3 più forti e si evolvono, ma non scendono mai sotto il loro livello di base.
+- **Palestre da boss:** dopo la LEGA alcune palestre diventano una sfida unica. Le porte si chiudono e si esce solo dopo averle battute tutte. Poi il capopalestra si risfida ogni giorno.
 - **LEGA più difficile** quando la sfidi di nuovo.
 - Nuove musiche di lotta e remix dei temi classici.
 
@@ -109,7 +114,7 @@ Due correzioni. Storia, testi e lotte non cambiano.
 - L'ora si corregge quando vuoi, dalle OPZIONI.
 - Anni bisestili e ora legale automatici (ORA LEGALE: AUTO, SÌ o NO).
 - FORMATO ORA: 24 ore oppure 12 ore con AM/PM.
-- Con l'orologio regolato, un allenatore già risfidato accetta un'altra rivincita dal giorno dopo.
+- Con l'orologio regolato, un allenatore o un capopalestra già risfidato accetta un'altra rivincita dal giorno dopo.
 - Senza orologio il gioco funziona lo stesso.
 
 ### OPZIONI a pagine
@@ -249,13 +254,13 @@ Controlla i codici qui sotto: quelli della tua ROM devono essere uguali a quelli
 ### Versione e codici di controllo
 
 <!-- CHECKSUM:INIZIO -->
-**Versione 1.0.1** – file della patch: `pokemon-giallo-i-dati-perduti-v1.0.1.bps`
+**Versione 1.0.2** – file della patch: `pokemon-giallo-i-dati-perduti-v1.0.2.bps`
 
 | File | Grandezza | CRC32 | MD5 | SHA-1 |
 |---|---|---|---|---|
 | ROM di partenza (Pokémon Giallo italiano) | 1.048.576 byte | `8B56FE33` | `3343ceca5dd6586e4774609526167d55` | `05bb8e99f24d498613930949730afa8024e77d08` |
-| Gioco finito, dopo la patch | 2.097.152 byte | `ECA135B4` | `a12ad500981f70186fb10f9365a48ca3` | `2dde8ec6d90b9dd15eb19d2e22cb33c6b1b0cef4` |
-| Patch | 926.423 byte | `2144DF1C` | `68430c822008db94bdccae01725b5c3e` | `75fa66833ed77d228a591e3f99ce1e4e952243f1` |
+| Gioco finito, dopo la patch | 2.097.152 byte | `F49C53FE` | `b403fa285ea636af382bd3ab2a008783` | `5ec8efceb5cb19abc3a798e220f532ca08ee2107` |
+| Patch | 926.753 byte | `2144DF1C` | `2d595bff582d73ecb888698eb30781df` | `a185f4c44d3cef4873082d02e5fcb8d8614b912d` |
 <!-- CHECKSUM:FINE -->
 
 ---
