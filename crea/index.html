@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Crea il gioco – I DATI PERDUTI</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#08080e;color:#f4f4f4;font:19px/1.5 system-ui,sans-serif}
+main{max-width:560px;margin:0 auto;padding:28px 20px 48px}h1{font-size:30px;line-height:1.2;margin:0 0 8px;color:#ffd628}
+p{margin:12px 0}.b{display:block;width:100%;padding:20px;margin:20px 0;border:0;border-radius:14px;background:#ffd628;color:#08080e;font:700 21px system-ui,sans-serif;text-align:center;text-decoration:none;cursor:pointer}
+input{position:absolute;opacity:0;width:1px;height:1px}input:focus-visible+label{outline:4px solid #94c8c8}
+.ita{padding:14px 16px;border:2px solid #ffd628;border-radius:12px;font-size:17px}
+#esito{padding:16px;border-radius:12px;background:#1b2430}#esito.no{background:#5a1a1a}#esito.si{background:#14502c}[hidden]{display:none!important}
+video{display:block;width:100%;max-width:300px;aspect-ratio:9/16;margin:28px auto;border-radius:14px}
+small{color:#aab;font-size:15px}a{color:#94c8c8}a.b{color:#08080e}
+</style></head><body><main>
+<h1>Crea il tuo gioco</h1>
+<p>Scegli il <b>tuo</b> file di <b>Pokémon Giallo in italiano</b> (finisce in <b>.gbc</b> o <b>.gb</b>). Al resto pensa questa pagina.</p>
+<p class="ita"><b>⚠️ Solo quello italiano!</b><br>Pokémon Versione Gialla – Speciale Edizione Pikachu<br>Codice sulla cartuccia: <b style="white-space:nowrap">DMG-APSI-ITA</b></p>
+<input type="file" id="rom"><label class="b" for="rom">1. Scegli Pokémon Giallo</label>
+<div id="esito" role="status" aria-live="polite" hidden></div>
+<a class="b" id="giu" hidden>2. Scarica il gioco nuovo</a>
+<p id="poi" hidden>Fatto? Ora apri il gioco con l'emulatore: <a href="https://github.com/Giuseppe209/pokemon-giallo-i-dati-perduti/blob/main/ISTRUZIONI.md">ecco come si fa</a>.</p>
+<video src="come-si-fa.mp4" poster="come-si-fa.jpg" controls playsinline preload="none" aria-label="Video: come si crea il gioco"></video>
+<p><small>Il tuo file resta sul tuo telefono o computer: non viene inviato a nessuno. Qui c'è solo la patch: il gioco originale lo ricavi dalla tua cartuccia.</small></p>
+<p><small>Contiamo solo quante volte viene scaricato il gioco, con GoatCounter: niente cookie e niente nomi.</small></p>
+<p><small>Mod amatoriale gratuita e non ufficiale. Non è legata a Nintendo, Game Freak, Creatures o The Pokémon Company.</small></p>
+</main><script>
+const $=i=>document.getElementById(i),TAB=Array.from({length:256},(_,n)=>{for(let k=0;k<8;k++)n=n&1?n>>>1^0xEDB88320:n>>>1;return n>>>0});
+const crc=b=>{let c=~0;for(let i=0;i<b.length;i++)c=c>>>8^TAB[(c^b[i])&255];return ~c>>>0};
+const u32=(b,i)=>(b[i]|b[i+1]<<8|b[i+2]<<16|b[i+3]<<24)>>>0;
+function dico(t,c){const e=$('esito');e.textContent=t;e.className=c||'';e.hidden=false}
+function applica(P,S){
+  let i=4;const f=P.length-12,n=()=>{let d=0,s=1;for(;;){const x=P[i++];d+=(x&127)*s;if(x&128)return d;s*=128;d+=s}},seg=()=>{const y=n(),v=Math.floor(y/2);return y%2?-v:v};
+  n();const O=new Uint8Array(n()),m=n();i+=m;let o=0,a=0,b=0;
+  while(i<f){const x=n(),k=x%4;let l=Math.floor(x/4)+1;
+    if(k==0)while(l--){O[o]=S[o];o++}else if(k==1)while(l--)O[o++]=P[i++];
+    else if(k==2){a+=seg();while(l--)O[o++]=S[a++]}else{b+=seg();while(l--)O[o++]=O[b++]}}
+  return O}
+let url;
+$('rom').addEventListener('change',async e=>{
+  const f=e.target.files[0];if(!f)return;$('giu').hidden=$('poi').hidden=true;dico('Un attimo...');
+  try{
+    const S=new Uint8Array(await f.arrayBuffer());
+    if(S[0]==0x50&&S[1]==0x4B)return dico('Questo è un file .zip. Aprilo (estrai) e scegli il file .gbc o .gb che c\'è dentro.','no');
+    const r=await fetch('patch.bps',{cache:'no-cache'});if(!r.ok)throw 0;const P=new Uint8Array(await r.arrayBuffer()),z=P.length;
+    if(String.fromCharCode(...P.slice(0,4))!='BPS1'||crc(P.subarray(0,z-4))!=u32(P,z-4))throw 0;
+    const c=crc(S);
+    if(c==u32(P,z-8))return dico('Questo è già il gioco nuovo: puoi giocarci subito!','si');
+    if(c!=u32(P,z-12))return dico('Questo file non va bene. Serve Pokémon Giallo in italiano, mai modificato. Sulla cartuccia c\'è scritto DMG-APSI-ITA. In un\'altra lingua non funziona.','no');
+    const O=applica(P,S);if(crc(O)!=u32(P,z-8))throw 0;
+    if(url)URL.revokeObjectURL(url);url=URL.createObjectURL(new Blob([O],{type:'application/octet-stream'}));
+    $('giu').href=url;$('giu').download='Pokemon Giallo - I DATI PERDUTI.gbc';$('giu').hidden=$('poi').hidden=false;dico('Pronto! Il gioco è stato creato e controllato.','si');
+  }catch(_){dico('Qualcosa è andato storto. Controlla la connessione, ricarica la pagina e riprova.','no')}
+  e.target.value=''});
+// contatore: un +1 per ogni pagina aperta in cui si scarica il gioco; se non risponde, il download va avanti lo stesso
+$('giu').addEventListener('click',()=>{try{navigator.sendBeacon('https://idatiperduti.goatcounter.com/count?p=gioco-scaricato&t=Gioco%20scaricato&e=true&rnd='+Math.random().toString(36).slice(2))}catch(_){}},{once:true});
+</script></body></html>
