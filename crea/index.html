@@ -9,6 +9,8 @@ input{position:absolute;opacity:0;width:1px;height:1px}input:focus-visible+label
 .ita{padding:14px 16px;border:2px solid #ffd628;border-radius:12px;font-size:17px}
 #esito{padding:16px;border-radius:12px;background:#1b2430}#esito.no{background:#5a1a1a}#esito.si{background:#14502c}[hidden]{display:none!important}
 video{display:block;width:100%;max-width:300px;aspect-ratio:9/16;margin:28px auto;border-radius:14px}
+.cfr{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}figure{margin:0;border:3px solid #2f9e5b;border-radius:12px;overflow:hidden;background:#151c26}figure.no{border-color:#c43c3c}figure img{display:block;width:100%;height:auto;image-rendering:pixelated}figcaption{padding:10px;font-size:17px;line-height:1.35}
+h2{font-size:24px;line-height:1.25;margin:34px 0 8px;color:#ffd628}
 small{color:#aab;font-size:15px}a{color:#94c8c8}a.b{color:#08080e}
 </style></head><body><main>
 <h1>Crea il tuo gioco</h1>
@@ -17,8 +19,16 @@ small{color:#aab;font-size:15px}a{color:#94c8c8}a.b{color:#08080e}
 <input type="file" id="rom"><label class="b" for="rom">1. Scegli Pokémon Giallo</label>
 <div id="esito" role="status" aria-live="polite" hidden></div>
 <a class="b" id="giu" hidden>2. Scarica il gioco nuovo</a>
-<p id="poi" hidden>Fatto? Ora apri il gioco con l'emulatore: <a href="../guida/">ecco come si fa</a>.</p>
+<p id="poi" hidden>Nell'emulatore apri il file nuovo, <b>Pokemon Giallo - I DATI PERDUTI</b>, non quello vecchio: <a href="../guida/">ecco come si fa</a>.</p>
 <p>Non sai da dove cominciare? <a href="../guida/">Guida da zero, passo per passo</a>.</p>
+<h2 id="controllo">Sto giocando a quello giusto?</h2>
+<p>All'inizio i due giochi sembrano <b>uguali</b>: anche quello nuovo parte con PIKACHU. Per capirlo scegli <b>NUOVO GIOCO</b> e guarda che cosa compare:</p>
+<div class="cfr">
+<figure class="si"><img src="../guida/giusto.png" width="480" height="432" alt="Schermata arancione REGOLA, che chiede ora, giorno e data"><figcaption>✅ <b>GIUSTO</b><br>Schermata arancione: ti chiede l'ora</figcaption></figure>
+<figure class="no"><img src="../guida/originale.png" width="480" height="432" alt="Il PROF.OAK che dà subito il benvenuto"><figcaption>❌ <b>È quello vecchio</b><br>Il PROF.OAK parla subito</figcaption></figure>
+</div>
+<p><b>Non sei sicuro del file?</b> Tocca il pulsante 1 e scegli il gioco che stai usando: se è già quello nuovo, te lo dico io.</p>
+<h2>Guarda come si fa</h2>
 <video src="come-si-fa.mp4" poster="come-si-fa.jpg" controls playsinline preload="none" aria-label="Video: come si crea il gioco"></video>
 <p><small>Il tuo file resta sul tuo telefono o computer: non viene inviato a nessuno. Qui c'è solo la patch: il gioco originale lo ricavi dalla tua cartuccia.</small></p>
 <p><small>Contiamo solo quante volte viene scaricato il gioco, con GoatCounter: niente cookie e niente nomi.</small></p>
@@ -44,11 +54,11 @@ $('rom').addEventListener('change',async e=>{
     const r=await fetch('patch.bps',{cache:'no-cache'});if(!r.ok)throw 0;const P=new Uint8Array(await r.arrayBuffer()),z=P.length;
     if(String.fromCharCode(...P.slice(0,4))!='BPS1'||crc(P.subarray(0,z-4))!=u32(P,z-4))throw 0;
     const c=crc(S);
-    if(c==u32(P,z-8))return dico('Questo è già il gioco nuovo: puoi giocarci subito!','si');
+    if(c==u32(P,z-8))return dico('✅ Questo è già il gioco nuovo, quello giusto: puoi giocarci subito!','si');
     if(c!=u32(P,z-12))return dico('Questo file non va bene. Serve Pokémon Giallo in italiano, mai modificato. Sulla cartuccia c\'è scritto DMG-APSI-ITA. In un\'altra lingua non funziona.','no');
     const O=applica(P,S);if(crc(O)!=u32(P,z-8))throw 0;
     if(url)URL.revokeObjectURL(url);url=URL.createObjectURL(new Blob([O],{type:'application/octet-stream'}));
-    $('giu').href=url;$('giu').download='Pokemon Giallo - I DATI PERDUTI.gbc';$('giu').hidden=$('poi').hidden=false;dico('Pronto! Il gioco è stato creato e controllato.','si');
+    $('giu').href=url;$('giu').download='Pokemon Giallo - I DATI PERDUTI.gbc';$('giu').hidden=$('poi').hidden=false;dico('Pronto! Il gioco nuovo è stato creato. Non hai ancora finito: tocca il pulsante 2 per scaricarlo.','si');
   }catch(_){dico('Qualcosa è andato storto. Controlla la connessione, ricarica la pagina e riprova.','no')}
   e.target.value=''});
 // contatore: un +1 per ogni pagina aperta in cui si scarica il gioco; se non risponde, il download va avanti lo stesso
