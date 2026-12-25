@@ -114,11 +114,24 @@ Ora vai al tuo: [Android](#android) · [iPhone e iPad](#iphone-e-ipad) · [Windo
 
 ---
 
+## Sto giocando a quello giusto?
+
+All'inizio i due giochi sembrano **uguali**: anche quello nuovo parte con PIKACHU. Scegli **NUOVO GIOCO** e guarda:
+
+| ✅ GIUSTO | ❌ È quello vecchio |
+|---|---|
+| <img src="guida/giusto.png" width="240" alt="Schermata arancione che chiede l'ora"> | <img src="guida/originale.png" width="240" alt="Il PROF.OAK parla subito"> |
+| Schermata arancione: ti chiede l'ora | Il PROF.OAK parla subito |
+
+Se è quello vecchio, apri **Pokemon Giallo - I DATI PERDUTI.gbc**.
+
+---
+
 ## Le 4 regole d'oro
 
 1. 💾 **Salva sempre dal gioco:** premi START e scegli SALVA. I salvataggi rapidi dell'emulatore sono comodi, ma non bastano.
 2. 🆕 **Comincia una partita nuova.** Non usare un salvataggio del Pokémon Giallo originale.
-3. 🕐 **Al primo avvio il gioco ti chiede l'ora.** Mettila giusta: giorno e notte la seguono davvero.
+3. 🕐 **Quando scegli NUOVO GIOCO ti chiede l'ora.** Mettila giusta: giorno e notte la seguono davvero.
 4. ⭐ **Salva prima di sfidare un POKéMON leggendario.** Se lo batti senza catturarlo, non torna più.
 
 ---
@@ -130,7 +143,7 @@ Ora vai al tuo: [Android](#android) · [iPhone e iPad](#iphone-e-ipad) · [Windo
 | La pagina dice **"Questo file non va bene"** | Il gioco è in un'altra lingua o è già stato modificato. Serve quello italiano, mai toccato: sulla cartuccia c'è scritto **DMG-APSI-ITA** |
 | La pagina dice che è un file **.zip** | Aprilo (estrai) e scegli il file `.gbc` o `.gb` che c'è dentro |
 | La pagina dice **"Qualcosa è andato storto"** | Controlla la connessione, ricarica la pagina e riprova |
-| Si apre ancora il gioco vecchio | Hai aperto l'originale. Apri **Pokemon Giallo - I DATI PERDUTI.gbc** |
+| Sembra il gioco vecchio | All'inizio sono uguali: [controlla così](#sto-giocando-a-quello-giusto) |
 | Dice che il gioco è solo per **Game Boy Color** | Nelle impostazioni dell'emulatore scegli **Game Boy Color** o **Automatico** |
 | Chi si muove lascia una scia | Spegni **Frame Blending** nelle impostazioni dell'emulatore |
 | Mi chiede l'ora ogni volta | L'emulatore non salva l'orologio: usa uno di quelli consigliati qui |
