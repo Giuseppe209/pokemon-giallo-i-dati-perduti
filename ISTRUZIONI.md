@@ -142,6 +142,7 @@ Se è quello vecchio, apri **Pokemon Giallo - I DATI PERDUTI.gbc**.
 
 | Che cosa succede | Che cosa fare |
 |---|---|
+| Il **download non parte** | Forse hai aperto la pagina da Instagram o da un'altra app. Tocca **⋯** in alto a destra, scegli **Apri nel browser esterno** e rifai da capo |
 | La pagina dice **"Questo file non va bene"** | Il gioco è in un'altra lingua o è già stato modificato. Serve quello italiano, mai toccato: sulla cartuccia c'è scritto **DMG-APSI-ITA** |
 | La pagina dice che è un file **.zip** | Ricarica la pagina: adesso lo apre da sola. Se ha una password, aprilo tu e scegli il file `.gbc` o `.gb` che c'è dentro |
 | La pagina dice **"Qualcosa è andato storto"** | Controlla la connessione, ricarica la pagina e riprova |
