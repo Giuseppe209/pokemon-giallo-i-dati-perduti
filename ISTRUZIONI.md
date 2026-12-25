@@ -116,7 +116,7 @@ Ora vai al tuo: [Android](#android) · [iPhone e iPad](#iphone-e-ipad) · [Windo
 
 ## Sto giocando a quello giusto?
 
-All'inizio i due giochi sembrano **uguali**: anche quello nuovo parte con PIKACHU. Hai due modi per capirlo: l'anno sulla primissima schermata, oppure che cosa compare quando scegli **NUOVO GIOCO**.
+All'inizio i due giochi sembrano **uguali**: anche quello nuovo parte con PIKACHU. Hai due modi per capirlo: l'anno sulla primissima schermata (quella con scritto GAME FREAK, prima di PIKACHU), oppure che cosa compare quando scegli **NUOVO GIOCO**.
 
 | ✅ GIUSTO | ❌ È quello vecchio |
 |---|---|
