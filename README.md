@@ -5,10 +5,14 @@
 ▶ **[Guarda il trailer ufficiale](https://youtu.be/PaYc_o0xnDc)**
 
 Una mod amatoriale di Pokémon Giallo, solo per Game Boy Color.
-Il Kanto che conosci, più fluido e più vivo. E dopo la LEGA, un'avventura mai vista.
+La Kanto che conosci, più fluida e più viva. E dopo la LEGA, un'avventura mai vista.
 
-> **Esce il 25 dicembre 2026.**
+> ## 🎮 Disponibile ora, gratis
+> **[👉 Crea il tuo gioco](https://giuseppe209.github.io/pokemon-giallo-i-dati-perduti/crea/)** · **[📖 Come si gioca, passo per passo](ISTRUZIONI.md)** (Android, iPhone, Windows, Mac, Linux)
+>
 > Qui trovi solo la patch: serve la tua copia della **ROM italiana di Pokémon Giallo**.
+>
+> ⚠️ **Solo quella italiana:** Pokémon Versione Gialla – Speciale Edizione Pikachu, codice sulla cartuccia **DMG-APSI-ITA**. Le altre lingue non funzionano.
 
 ---
 
@@ -18,7 +22,7 @@ Il Kanto che conosci, più fluido e più vivo. E dopo la LEGA, un'avventura mai 
 - **POKéDEX:** tutti i 151 si ottengono giocando da soli. E poi **+34 ???**
 - **FLUIDITÀ a 60 immagini al secondo**: mondo, lotte, scene e filmati. Si spegne dalle OPZIONI.
 - **Giorno e notte con l'orologio vero** della cartuccia: colori, finestre accese e musica cambiano con l'ora.
-- **Menu nuovi:** OPZIONI a tre pagine, menu START con giorno, data e ora, POKéGEAR nel menu.
+- **Menu nuovi:** OPZIONI a tre pagine, menu START con giorno, data e ora.
 - **Grafica in stile Cristallo:** sprite di lotta, POKéMON animati, cromatici, icone a colori, barra ESP.
 - **Scene animate:** quello che il gioco raccontava solo a parole ora si vede, con animazioni e suoni.
 - **Comodità moderne:** scarpe da corsa, bici a due marce, MN dallo zaino, BOX nuovo, DETECTOR con radar.
@@ -47,7 +51,7 @@ Il Kanto che conosci, più fluido e più vivo. E dopo la LEGA, un'avventura mai 
 - Nel Giallo molte cose succedevano solo nel testo. Ora si vedono: animazioni, movimenti ed effetti sonori.
 - I testi originali restano: l'animazione parte insieme al testo.
 - Fogli, lettere e diari a tutto schermo. Terminali, televisori, foto.
-- Chiamate al POKéGEAR a tutto schermo, con l'antenna e la linea che disturba nelle grotte.
+- Telefonate a tutto schermo, con l'antenna e la linea che disturba nelle grotte.
 - Ogni scena che ferma la musica la fa ripartire dal punto in cui era.
 
 ### Lotte
@@ -64,7 +68,6 @@ Il Kanto che conosci, più fluido e più vivo. E dopo la LEGA, un'avventura mai 
 - **IV, EV e felicità:** nella scheda STAT., SELECT mostra statistiche, valori base, IV ed EV (e la felicità di PIKACHU).
 - Un personaggio del CENTRO COMMERCIALE di AZZURROPOLI azzera gli EV di un POKéMON.
 - Le statistiche si ricalcolano dopo ogni lotta, anche al livello 100.
-- Un POKéMON senza soprannome prende il nome della specie nuova quando si evolve.
 
 ### Oggetti
 - **DETECTOR rinnovato** (vedi sotto).
@@ -80,12 +83,13 @@ Il Kanto che conosci, più fluido e più vivo. E dopo la LEGA, un'avventura mai 
 - Il Giallo aggiorna lo schermo 30 volte al secondo. Con FLUIDITÀ diventa 60.
 - Vale per mondo, grotte, lotte, scene e filmati.
 - La velocità del gioco non cambia: cambia solo quanto è morbido il movimento.
-- OPZIONI → GRAFICA → FLUIDITÀ. Con NO il gioco è uguale all'originale.
+- OPZIONI → GRAFICA → FLUIDITÀ. Con NO si torna alle 30 immagini al secondo dell'originale.
 
 ### Giorno e notte
 - Quattro parti del giorno: MATTINA (6-12), POMERIGGIO (12-18), SERA (18-24), NOTTE (0-6).
+- La SERA comincia col tramonto, fino alle 19:30. Poi arrivano i colori della notte.
 - Cambiano i colori di città e percorsi, BOSCO SMERALDO, ZONA SAFARI e porto.
-- La sera molte finestre sono accese, di notte meno.
+- Le finestre si accendono alle 18 e restano accese fino a mezzanotte. Di notte ne resta accesa solo una parte.
 - I personaggi restano a colori pieni, come in Cristallo.
 - Il cambio è graduale, circa 4 secondi.
 - Musica di città e percorsi: la sera un po' più lenta, di notte più lenta e più bassa di due semitoni.
@@ -98,7 +102,7 @@ Il Kanto che conosci, più fluido e più vivo. E dopo la LEGA, un'avventura mai 
 - L'ora si corregge quando vuoi, dalle OPZIONI.
 - Anni bisestili e ora legale automatici (ORA LEGALE: AUTO, SÌ o NO).
 - FORMATO ORA: 24 ore oppure 12 ore con AM/PM.
-- Le rivincite con gli allenatori tornano dal giorno dopo.
+- Con l'orologio regolato, un allenatore già risfidato accetta un'altra rivincita dal giorno dopo.
 - Senza orologio il gioco funziona lo stesso.
 
 ### OPZIONI a pagine
@@ -110,10 +114,8 @@ Tre pagine colorate. SELECT cambia pagina, B o START esce. In basso, due righe s
 | GRAFICA | FLUIDITÀ, ANIMAZIONE, CORNICE, CARTELLO ZONA |
 | OROLOGIO | GIORNO/NOTTE, CARTELLO ORA, FORMATO ORA, ORA LEGALE, REGOLA |
 
-### Menu START e POKéGEAR
+### Menu START
 - Accanto al menu START un riquadro con giorno, data e ora, che scorrono a menu aperto.
-- Il POKéGEAR, quando lo ricevi, sta nel menu START e non nella borsa. La voce è scritta come in Cristallo.
-- Dentro il POKéGEAR ci sono anche giorno e ora. SELECT lo assegna al tasto SELECT.
 
 ### ZONA SAFARI
 - Una striscia in basso, sempre visibile mentre cammini: passi rimasti con una barra colorata e BALL rimaste.
@@ -130,7 +132,7 @@ Tre pagine colorate. SELECT cambia pagina, B o START esce. In basso, due righe s
 ### In giro per il mondo
 - **Scarpe da corsa:** si corre tenendo B. PIKACHU tiene il passo.
 - **Bici a due marce:** B cambia marcia, con l'icona 1/2. Buono a tutto schermo e scheda tecnica al negozio.
-- **MN come in Let's Go:** con la MN nello zaino e la medaglia giusta, TAGLIO, SURF, FORZA, VOLO e FLASH si usano anche se nessun POKéMON conosce la mossa.
+- **MN come in Let's Go:** con la MN nello zaino e la medaglia giusta, TAGLIO, SURF, FORZA, VOLO e FLASH si usano anche se nessun POKéMON conosce la mossa. Nello ZAINO, INSEGNA la insegna come sempre.
 - **MN dal campo:** premendo A davanti a un albero, all'acqua o a un masso il gioco chiede se usare la mossa.
 - Le MN si possono dimenticare. La voce MOSSE fa ricordare le mosse.
 - **ASSEGNA:** uno strumento chiave si assegna a SELECT.
@@ -169,7 +171,7 @@ Tre pagine colorate. SELECT cambia pagina, B o START esce. In basso, due righe s
 - **Entrata in lotta** senza il fotogramma perso all'inizio dell'animazione.
 - **Musica che riprende** dal punto giusto dopo scene, chiamate e jingle.
 - **Codice nuovo nei banchi liberi:** i banchi pieni dell'originale non sono stati riorganizzati.
-- **Prove automatiche:** ogni modifica è confrontata fotogramma per fotogramma su 13 percorsi di gioco; un giocatore automatico ha giocato partite complete, fino al POKéDEX completo.
+- **Prove automatiche:** le versioni sono confrontate fra loro fotogramma per fotogramma su 13 percorsi di gioco. Un giocatore automatico ha giocato la storia da NUOVO GIOCO fino alla fine, con strumenti in più per salire di livello; il finale col POKéDEX completo è stato provato a parte.
 
 ---
 
@@ -202,24 +204,89 @@ Oltre 60 correzioni, dall'elenco dei bug noti del progetto pret. Alcuni esempi:
 
 ---
 
-## Compatibilità
+## Prima di giocare: 4 cose importanti
 
-- **Solo Game Boy Color.** Su Game Boy classico compare un avviso, come in Cristallo.
-- **Cartuccia con orologio (MBC3 con orologio, pila e memoria).** Senza orologio il gioco va lo stesso: giorno e notte restano spenti.
-- **Emulatori usati per le prove:** PyBoy e SameBoy, in modalità Game Boy Color.
-- **Game Boy Color vero:** in prova.
-- **Cavo link:** fra due giochi con la mod scambi e lotte funzionano; verso un gioco originale i POKéMON nuovi non passano. Provato su emulatore; fra due console vere in prova.
+1. **Serve la modalità Game Boy Color.** Lascia l'emulatore su "Automatico" oppure scegli "Game Boy Color".
+   Se vedi l'avviso che il gioco è solo per Game Boy Color, la modalità è sbagliata.
+2. **Alcuni POKéMON sono unici.** Se li batti puoi perderli <ins>**per sempre**</ins>: i leggendari di Kanto non tornano.
+   Salva dal menu START prima di sfidarli. Per vedere il finale servono tutti i POKéMON del POKéDEX.
+3. **Non caricare stati rapidi di una versione vecchia.** Uno stato rapido (il salvataggio dell'emulatore) va bene solo con la
+   versione del gioco con cui è stato fatto: con un'altra il gioco può bloccarsi. Quando cambi versione, salva dal menu START,
+   chiudi il gioco e riparti da CONTINUA.
+4. **Comincia una partita nuova.** I salvataggi del Pokémon Giallo originale non sono stati provati con la mod.
+   Non usare un salvataggio della mod col gioco originale: si blocca.
 
 ---
 
 ## Come applicare la patch
 
-1. Procurati la tua copia della **ROM italiana di Pokémon Giallo** (un file .gbc ricavato dalla tua cartuccia). Le versioni in altre lingue non funzionano.
-2. Scarica la patch dalla pagina delle uscite di questo progetto.
-3. Applicala con uno strumento per patch, per esempio **Floating IPS** (Windows) o **Rom Patcher JS** (dal browser).
-4. Avvia il file ottenuto su un emulatore Game Boy Color o su una cartuccia con orologio.
+La patch è un piccolo file che trasforma la tua copia del gioco originale nella mod. Da sola non si può giocare.
 
-**Formato della patch, versione esatta del gioco da usare e checksum: il 25/12.**
+**Ti servono:**
+- la tua copia della **ROM italiana di Pokémon Giallo**, un file .gbc ricavato dalla tua cartuccia (codice **DMG-APSI-ITA**). Le altre lingue non funzionano;
+- la patch: è già dentro la pagina qui sotto. Per i più esperti c'è anche il file **.bps**, nella [pagina delle uscite](https://github.com/Giuseppe209/pokemon-giallo-i-dati-perduti/releases/latest).
+
+Tieni da parte una copia della ROM originale.
+
+**Il modo più semplice, uguale su telefono e computer:** apri la pagina **[Crea il tuo gioco](https://giuseppe209.github.io/pokemon-giallo-i-dati-perduti/crea/)**,
+scegli la tua ROM e scarica il gioco nuovo. La patch è già dentro la pagina e il tuo file non viene inviato a nessuno.
+
+**[Istruzioni complete passo per passo](ISTRUZIONI.md)**: Android, iPhone e iPad, Windows, Mac, Linux.
+
+**Col file .bps** vanno bene anche [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) e, su Windows, **Floating IPS** (Flips): **Apply Patch**, poi il file .bps, poi la ROM.
+
+### Se la patch dà errore
+Quasi sempre la ROM di partenza è diversa: un'altra lingua, una copia già modificata o un file ancora nello .zip.
+Controlla i codici qui sotto: quelli della tua ROM devono essere uguali a quelli della prima riga. Rom Patcher JS li mostra quando scegli il file.
+
+### Versione e codici di controllo
+
+<!-- CHECKSUM:INIZIO -->
+**Versione 1.0** – file della patch: `pokemon-giallo-i-dati-perduti-v1.0.bps`
+
+| File | Grandezza | CRC32 | MD5 | SHA-1 |
+|---|---|---|---|---|
+| ROM di partenza (Pokémon Giallo italiano) | 1.048.576 byte | `8B56FE33` | `3343ceca5dd6586e4774609526167d55` | `05bb8e99f24d498613930949730afa8024e77d08` |
+| Gioco finito, dopo la patch | 2.097.152 byte | `28D60B7D` | `6cec4f31bb524586bf0eb4a94c42c350` | `7155e0dbeb0d53c6d82197555890a5ccb7decfa2` |
+| Patch | 926.404 byte | `2144DF1C` | `4fab438042b9fed8cfa3bc9a83a5c767` | `39b471c99e4fdfe9fc129697f3ee8a48b2456914` |
+<!-- CHECKSUM:FINE -->
+
+---
+
+## Dove giocare
+
+- **Solo Game Boy Color.** Su Game Boy classico compare un avviso, come in Cristallo.
+- **Cartuccia:** serve un modello MBC3 con orologio, pila, 2 MB di ROM e 32 KB di memoria per i salvataggi.
+- **Senza orologio** il gioco va lo stesso: giorno e notte restano spenti.
+
+### Emulatori
+
+**Come avviarli e quali impostazioni usare: [Guida agli emulatori](GUIDA_EMULATORI.md)** (PC, Android, iPhone).
+
+Il gioco usa l'orologio della cartuccia: l'emulatore deve imitarlo bene e salvarlo quando lo chiudi.
+Le prove sono state fatte su computer, con versioni del gioco dal 21 al 23 dicembre 2026. **Nessuna prova su un telefono vero o su un Game Boy Color vero.**
+
+| Emulatore | Dove | Provato? | Risultato |
+|---|---|---|---|
+| **SameBoy** | computer | sì | funziona, orologio compreso |
+| **mGBA** 0.10.5 | computer | sì | funziona, orologio compreso |
+| **VisualBoyAdvance** 1.7.2 e 1.8 | computer | sì | funziona, orologio compreso |
+| **VisualBoyAdvance-M** 2.1.11 e 2.2.3 | computer | sì, ma non la versione per Windows | funziona, orologio compreso |
+| **RetroArch**, core **Gambatte**, **mGBA**, **SameBoy** o **VBA-M** | computer, Android, iPhone | i core sì, l'app no | i core funzionano, orologio compreso |
+| **RetroArch**, core **Gearboy** | computer, Android, iPhone | il core sì, l'app no | **da evitare**: l'orologio si ferma quando chiudi |
+| **RetroArch**, core **TGB Dual** | computer, Android, iPhone | il core sì, l'app no | **da evitare**: l'orologio si perde ogni volta che chiudi |
+| **Lemuroid** | Android | il suo motore (Gambatte) sì, l'app no | lascia acceso il salvataggio automatico dello stato, altrimenti l'orologio si perde |
+| **Delta**, **Provenance**, **SameBoy per iPhone** | iPhone, iPad | non provato | – |
+| **GBC.emu**, **My OldBoy!**, **Pizza Boy**, **John GBAC** | Android | non provato | – |
+| **Game Boy Color vero** | cartuccia con orologio | non provato | – |
+
+Con un emulatore non provato, controlla l'orologio così: regola l'ora, salva, chiudi del tutto l'app, aspetta 5 minuti e riapri.
+Se l'ora è avanzata di 5 minuti e il gioco non ti chiede di regolarla, va bene.
+
+- **Avanti veloce:** si può usare.
+- **Se lasci il gioco chiuso per più di 500 giorni**, su alcuni emulatori la data può risultare sbagliata: correggila con REGOLA, nelle OPZIONI.
+- **Cavo link:** fra due giochi con la mod scambi e lotte funzionano. Verso un gioco originale i POKéMON nuovi non passano.
+  Provato solo su emulatore.
 
 ---
 
@@ -234,8 +301,15 @@ No. È solo per Game Boy Color.
 **E se la mia cartuccia o il mio emulatore non ha l'orologio?**
 Il gioco funziona lo stesso. Giorno e notte restano spenti: sempre i colori del pomeriggio.
 
+**Il gioco mi chiede di regolare l'ora ogni volta che lo apro. Perché?**
+L'emulatore non salva l'orologio. Usane uno che nella tabella **Emulatori** funziona "orologio compreso".
+
 **Si possono spegnere i 60 fps?**
 Sì: OPZIONI → GRAFICA → FLUIDITÀ su NO.
+
+**Se batto un POKéMON unico, posso ancora catturarlo?**
+Come nell'originale, un POKéMON unico battuto può andare perso <ins>**per sempre**</ins>: i leggendari di Kanto non tornano. Salva prima di sfidarlo.
+Per vedere il finale servono tutti i POKéMON del POKéDEX.
 
 **Si corre sempre?**
 No: si corre tenendo premuto B.
@@ -246,6 +320,17 @@ Le altre lingue sono in sviluppo per il 2027.
 
 **Quanto è lunga la parte nuova?**
 Non te lo diciamo. Niente spoiler: scoprilo giocando.
+
+---
+
+## Hai trovato un bug?
+
+Il gioco è stato provato a lungo, anche con un giocatore automatico. Ma è grande e lo ha fatto una persona sola:
+qualche piccolo difetto può essere sfuggito. Se ne trovi uno, mi scuso e ti chiedo una mano.
+
+1. Salva dal menu START, così non perdi niente.
+2. **[Segnala il bug qui](https://github.com/Giuseppe209/pokemon-giallo-i-dati-perduti/issues/new/choose)**: che cosa è successo, dove eri, con quale emulatore. Una foto aiuta tantissimo.
+3. Le correzioni escono in una nuova versione della patch. La applichi alla ROM **originale**, dai al gioco nuovo lo stesso nome di prima e riparti da CONTINUA.
 
 ---
 
@@ -273,13 +358,14 @@ Non te lo diciamo. Niente spoiler: scoprilo giocando.
 
 **Strumenti**
 - **RGBDS**, **PyBoy**, **SameBoy**.
+- Prove anche con **mGBA**, **VisualBoyAdvance**, **VisualBoyAdvance-M** e **Gambatte**.
 - Codice, testi e prove con l'aiuto di **Claude.ai** (Anthropic).
 
 **Trailer**
 - Voci del coro: **VocalSet** di J. Wilkins, P. Seetharaman, A. Wahl, B. Pardo, edizione a cura di S. Donaher ([doi.org/10.5281/zenodo.10200775](https://doi.org/10.5281/zenodo.10200775)), licenza [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), campioni modificati.
 - Orchestra e percussioni: **VSCO 2 Community Edition** e **Versilian Community Sample Library**, Versilian Studios (CC0).
 
-Tutti i crediti sono anche nei titoli di coda del gioco.
+I crediti del gioco sono anche nei suoi titoli di coda. Quelli del trailer sono solo qui.
 
 ---
 
