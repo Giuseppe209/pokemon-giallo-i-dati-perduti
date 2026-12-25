@@ -16,11 +16,16 @@ ol li::before{content:counter(n);position:absolute;left:14px;top:14px;width:34px
 .box{padding:14px 16px;border:2px solid #ffd628;border-radius:12px;margin:16px 0}.ok{border-color:#2f9e5b;background:#14502c}
 details{background:#151c26;border-radius:12px;margin:10px 0;padding:14px 16px}summary{cursor:pointer;font-weight:700}
 .cfr{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}.uno{grid-template-columns:1fr}figure{margin:0;border:3px solid #2f9e5b;border-radius:12px;overflow:hidden;background:#151c26}figure.no{border-color:#c43c3c}figure img{display:block;width:100%;height:auto;image-rendering:pixelated}figcaption{padding:10px;font-size:17px;line-height:1.35}
+h3{font-size:20px;margin:26px 0 8px}.g{padding:1px 8px;border-radius:6px;background:#3a3413;border:2px solid #ffd628}
+.imp{margin:14px 0;border:2px solid #3a4456;border-radius:14px;overflow:hidden;background:#151c26}.imp p{margin:0;padding:10px 14px;background:#263142;font-weight:700}
+.r{display:grid;grid-template-columns:1fr minmax(0,46%);gap:2px 12px;padding:11px 14px;border-top:1px solid #3a4456;font-size:17px;line-height:1.35;overflow-wrap:anywhere}.r b{text-align:right}.r em{grid-column:1/-1;font-style:normal;font-size:15px;color:#b8c0d0}
+.x{background:#3a3413;box-shadow:inset 5px 0 #ffd628}.x b{color:#ffd628}
 small{color:#aab;font-size:15px}[hidden]{display:none!important}ul{padding-left:22px}li{margin:6px 0}
 </style></head><body><main>
 <h1>Come si gioca, partendo da zero</h1>
 <p>Non serve capirne niente di computer. Fai un passo alla volta.</p>
 
+<p>⚙️ Cerchi solo le <b>impostazioni</b>? <a href="#imp-android">Android</a> · <a href="#imp-iphone">iPhone e iPad</a> · <a href="#imp-mac">Mac</a></p>
 <p>👀 Hai già il gioco e non sai se è quello nuovo? <a href="#controllo"><b>Controlla qui</b></a>.</p>
 
 <h2>Ti servono 3 cose, tutte e 3</h2>
@@ -64,9 +69,31 @@ small{color:#aab;font-size:15px}[hidden]{display:none!important}ul{padding-left:
 <h2>📱 Android · 4. Gioca</h2>
 <ol>
 <li>Apri <b>Lemuroid</b>.</li>
-<li>Quando ti chiede la cartella dei giochi, scegli <b>Giochi</b> e conferma.</li>
+<li>Quando ti chiede la cartella dei giochi, tocca <span class="t">Seleziona Cartella</span>, scegli <b>Giochi</b> e conferma.</li>
+<li>Se vedi <b>Attiva notifiche</b>, tocca <span class="t">Attiva</span> e poi <span class="t">Consenti</span>. Senza, il gioco può non partire.</li>
 <li>Aspetta qualche secondo: compare il gioco. Toccalo.</li>
 </ol>
+<h2 id="imp-android">📱 Android · 5. Le impostazioni di Lemuroid</h2>
+<p>Qui sotto trovi le voci, una per una. Quelle <span class="g">gialle</span> sono le più importanti. Le altre di solito sono già così: se una è diversa, mettila come nel disegno.</p>
+<ol>
+<li>Apri <b>Lemuroid</b>, senza far partire il gioco.</li>
+<li>Tocca l'<b>ingranaggio</b> ⚙️ in alto.</li>
+<li>Metti ogni voce come nel disegno:</li>
+</ol>
+<div class="imp"><p lang="it">ROM</p><div class="r x"><span lang="it">Cartella</span><b lang="it">Giochi</b><em>La cartella con il gioco.</em></div><div class="r"><span lang="it">Scansiona</span><b lang="it"></b><em>Toccalo solo se il gioco non compare.</em></div></div>
+<div class="imp"><p lang="it">Generale</p><div class="r x"><span lang="it">Salvataggio automatico stato</span><b lang="it">ACCESO</b><em>Se lo spegni, il gioco perde l'ora ogni volta che lo chiudi.</em></div><div class="r"><span lang="it">Modalità immersiva</span><b lang="it">SPENTO</b><em>Colora lo sfondo attorno al gioco.</em></div><div class="r"><span lang="it">Modalità HD</span><b lang="it">SPENTO</b><em>Cambia il disegno dei pixel.</em></div><div class="r"><span lang="it">Qualità modalità HD</span><b lang="it">grigia</b><em>Non si tocca: la HD è spenta.</em></div><div class="r x"><span lang="it">Filtro schermo</span><b lang="it">Nitido</b><em>Immagine pulita. Con Automatico vedi una griglia, come sul Game Boy vero.</em></div></div>
+<div class="imp"><p lang="it">Input</p><div class="r"><span lang="it">Vibra al tocco</span><b lang="it">Pressione</b><em>Vibra quando premi. Se ti dà fastidio: Nessuno.</em></div><div class="r"><span lang="it">Dispositivi esterni</span><b lang="it">non toccare</b><em>Serve solo con un controller.</em></div></div>
+<div class="imp"><p lang="it">Altro</p><div class="r"><span lang="it">Salvataggi Cloud</span><b lang="it">non toccare</b><em>Se non lo vedi, va bene lo stesso.</em></div><div class="r"><span lang="it">Cambia Core</span><b lang="it">non toccare</b></div><div class="r"><span lang="it">BIOS</span><b lang="it">non toccare</b><em>Per questo gioco non serve.</em></div><div class="r"><span lang="it">Impostazioni avanzate</span><b lang="it">apri</b><em>Toccalo: si apre la schermata qui sotto.</em></div></div>
+<div class="imp"><p lang="it">Impostazioni avanzate</p><div class="r"><span lang="it">Vibrazione</span><b lang="it">SPENTO</b><em>Questo gioco non la usa.</em></div><div class="r"><span lang="it">Vibrazione dispositivo</span><b lang="it">SPENTO</b></div><div class="r"><span lang="it">Sensibilità sensore inclinazione</span><b lang="it">non toccare</b></div><div class="r"><span lang="it">Preferisci audio a bassa latenza</span><b lang="it">SPENTO</b><em>Acceso può far gracchiare la musica.</em></div><div class="r"><span lang="it">Limite dimensione cache</span><b lang="it">non toccare</b></div><div class="r"><span lang="it">Caricamento diretto del gioco</span><b lang="it">ACCESO</b><em>Nelle versioni nuove può non esserci.</em></div><div class="r"><span lang="it">Ripristino impostazioni di fabbrica</span><b lang="it">non toccare</b><em>Rimette tutto com'era all'inizio.</em></div></div>
+<h2>📱 Android · 6. Le impostazioni dentro il gioco</h2>
+<ol>
+<li>Fai partire il gioco.</li>
+<li>Tra i tasti sullo schermo cerca quello con <b>tre righe</b> ☰, vicino a START: è il menu. <b>Tienilo premuto</b> per un secondo: un tocco veloce non basta.</li>
+<li>Tocca <span class="t">Impostazioni</span> e metti così:</li>
+</ol>
+<div class="imp"><p lang="it">Impostazioni (menu di gioco)</p><div class="r x"><span lang="it">Ghosting LCD</span><b lang="it">Disabilitato</b><em>Se è acceso, chi si muove lascia una scia.</em></div><div class="r"><span lang="it">Correzione colore</span><b lang="it">Disabilitato</b><em>Colori vivi.</em></div><div class="r"><span lang="it">Scurisci schermo</span><b lang="it">0</b><em>Più alto è il numero, più lo schermo è scuro.</em></div></div>
+<p class="box"><b>Quando smetti di giocare:</b> prima salva nel gioco (START, SALVA). Poi tieni premuto il tasto del menu e tocca <span class="t">Esci</span>. Non chiudere Lemuroid di colpo.</p>
+<p class="box"><b>Avanzamento Veloce:</b> non usarlo mentre il gioco ti chiede l'ora.</p>
 </section>
 
 <section id="iphone">
@@ -92,6 +119,27 @@ small{color:#aab;font-size:15px}[hidden]{display:none!important}ul{padding-left:
 <li>Scegli <b>Pokemon Giallo - I DATI PERDUTI</b>. È nella cartella <b>Download</b>.</li>
 <li>Tocca il gioco nell'elenco.</li>
 </ol>
+<h2 id="imp-iphone">🍎 iPhone · 4. Le impostazioni di SameBoy</h2>
+<p>SameBoy è solo in <b>inglese</b>: cerca le parole uguali a quelle scritte qui.</p>
+<p>Qui sotto trovi le voci, una per una. Quelle <span class="g">gialle</span> sono le più importanti. Le altre di solito sono già così: se una è diversa, mettila come nel disegno.</p>
+<ol>
+<li>In SameBoy tocca lo <b>schermo</b> del Game Boy: si apre il menu.</li>
+<li>Tocca <span class="t">Settings</span>. Vuol dire "impostazioni".</li>
+<li>Vedi 5 voci: <b>Emulation</b>, <b>Video</b>, <b>Audio</b>, <b>Controls</b> e <b>Themes</b>. Aprile una alla volta. Per tornare indietro tocca la <b>freccia</b> in alto a sinistra.</li>
+</ol>
+<h3>Emulation (come funziona il gioco)</h3>
+<div class="imp"><p lang="en">Emulation</p><div class="r"><span lang="en">Rewind Duration</span><b lang="en">2 Minutes</b><em>Di quanto puoi tornare indietro nel tempo.</em></div><div class="r x"><span lang="en">Real Time Clock Emulation</span><b lang="en">Sync to System Clock</b><em>L'orologio del gioco segue quello del telefono.</em></div><div class="r"><span lang="en">Cap Turbo Speed</span><b lang="en">spento</b><em>Velocità massima quando vai veloce.</em></div><div class="r"><span lang="en">Rewind Speed</span><b lang="en">100%</b></div><div class="r"><span lang="en">Boot ROMs</span><b lang="en">Use Built-in Boot ROMs</b></div><div class="r"><span lang="en">Emulated Revisions</span><b lang="en">non toccare</b></div></div>
+<h3>Video (l'immagine)</h3>
+<div class="imp"><p lang="en">Video</p><div class="r"><span lang="en">Graphics Filter</span><b lang="en">Nearest Neighbor (Pixelated)</b><em>Immagine nitida.</em></div><div class="r"><span lang="en">Color Correction</span><b lang="en">Modern – Balanced</b><em>Vuoi colori più accesi? Disabled.</em></div><div class="r"><span lang="en">Ambient Light Temperature</span><b lang="en">al centro</b></div><div class="r x"><span lang="en">Frame Blending</span><b lang="en">Disabled</b><em>All'inizio è su Accurate: chi si muove lascia una scia.</em></div><div class="r"><span lang="en">Monochrome Palette</span><b lang="en">non toccare</b><em>Vale solo per i giochi in bianco e nero.</em></div></div>
+<h3>Audio (il suono)</h3>
+<div class="imp"><p lang="en">Audio</p><div class="r x"><span lang="en">Enable Audio</span><b lang="en">Always</b><em>All'inizio è su Controlled by Silent Mode: con l'iPhone in silenzioso non senti niente.</em></div><div class="r"><span lang="en">High-pass Filter</span><b lang="en">Accurate (Emulate Hardware)</b></div><div class="r"><span lang="en">Interference volume</span><b lang="en">tutto a sinistra</b><em>È un fruscio finto: meglio a zero.</em></div></div>
+<h3>Controls (i tasti)</h3>
+<div class="imp"><p lang="en">Controls</p><div class="r"><span lang="en">Configure Game Controllers</span><b lang="en">non toccare</b><em>Serve solo con un controller.</em></div><div class="r"><span lang="en">D-pad Style</span><b lang="en">Standard</b><em>Con Swipe ti muovi strisciando il dito.</em></div><div class="r"><span lang="en">Single-Touch A+B</span><b lang="en">spento</b></div><div class="r"><span lang="en">Dynamically Control Speed</span><b lang="en">spento</b></div><div class="r"><span lang="en">Lock After Swiping</span><b lang="en">spento</b></div><div class="r x"><span lang="en">Swipe to Save and Load from Slot 1</span><b lang="en">spento</b><em>Acceso, puoi caricare un vecchio salvataggio per sbaglio.</em></div><div class="r"><span lang="en">Enable Rumble</span><b lang="en">For Rumble-Enabled Game Paks</b></div><div class="r"><span lang="en">Rumble Strength</span><b lang="en">non toccare</b></div><div class="r"><span lang="en">Enable Button Haptics</span><b lang="en">acceso</b><em>Il telefono vibra quando premi.</em></div><div class="r"><span lang="en">While Using a Controller…</span><b lang="en">non toccare</b></div><div class="r"><span lang="en">Controller Joystick Behavior</span><b lang="en">Digital</b></div></div>
+<h3>Themes (l'aspetto)</h3>
+<p>È solo il colore del Game Boy sullo schermo: scegli quello che ti piace.</p>
+<p>Quando hai finito torna alla prima schermata e tocca <span class="t">Close</span>.</p>
+<p class="box"><b>Attento al dito:</b> se strisci sullo schermo verso <b>sinistra</b> il gioco torna indietro nel tempo, verso <b>destra</b> va veloce. Non farlo mentre salvi o mentre ti chiede l'ora.</p>
+<p class="box"><b>Dice che serve il Game Boy Color?</b> Tocca lo schermo, poi <span class="t">Model</span>, poi <span class="t">Game Boy Color</span>. Il gioco si riavvia.</p>
 </section>
 
 <section id="windows">
@@ -141,6 +189,26 @@ small{color:#aab;font-size:15px}[hidden]{display:none!important}ul{padding-left:
 <li>In alto clicca <b>File</b>, poi <b>Open</b>.</li>
 <li>Scegli <b>Pokemon Giallo - I DATI PERDUTI</b>. È nella cartella <b>Download</b>.</li>
 </ol>
+<h2 id="imp-mac">🖥️ Mac · 4. Le impostazioni di SameBoy</h2>
+<p>SameBoy è solo in <b>inglese</b>: cerca le parole uguali a quelle scritte qui.</p>
+<p>Qui sotto trovi le voci, una per una. Quelle <span class="g">gialle</span> sono le più importanti. Le altre di solito sono già così: se una è diversa, mettila come nel disegno.</p>
+<ol>
+<li>In alto a sinistra, vicino alla mela, clicca <b>SameBoy</b>.</li>
+<li>Clicca <span class="t">Preferences…</span>. Su alcuni Mac si chiama <b>Settings…</b> o <b>Impostazioni…</b></li>
+<li>In alto vedi <b>Emulation</b>, <b>Video</b>, <b>Audio</b>, <b>Controls</b> e <b>Updates</b>. Cliccale una alla volta.</li>
+</ol>
+<h3>Emulation (come funziona il gioco)</h3>
+<div class="imp"><p lang="en">Emulation</p><div class="r x"><span lang="en">Real Time Clock emulation</span><b lang="en">Sync to system clock</b><em>L'orologio del gioco segue quello del Mac.</em></div><div class="r"><span lang="en">Rewinding duration</span><b lang="en">2 Minutes</b><em>Di quanto puoi tornare indietro nel tempo.</em></div><div class="r"><span lang="en">Boot ROMs location</span><b lang="en">Use built-in boot ROMs</b></div><div class="r"><span lang="en">Cap turbo speed to</span><b lang="en">spento</b></div><div class="r"><span lang="en">Le voci con "revision" e "model"</span><b lang="en">non toccare</b></div></div>
+<h3>Video (l'immagine)</h3>
+<div class="imp"><p lang="en">Video</p><div class="r"><span lang="en">Scaling filter</span><b lang="en">Pixelated</b><em>Immagine nitida.</em></div><div class="r"><span lang="en">Color correction</span><b lang="en">Modern – Balanced</b><em>Vuoi colori più accesi? Disabled.</em></div><div class="r"><span lang="en">Ambient light temperature</span><b lang="en">al centro</b></div><div class="r x"><span lang="en">Frame blending</span><b lang="en">Disabled</b><em>All'inizio è su Accurate: chi si muove lascia una scia.</em></div><div class="r"><span lang="en">Keep aspect ratio</span><b lang="en">acceso</b><em>Così l'immagine non si allarga.</em></div><div class="r"><span lang="en">Force integer scale</span><b lang="en">acceso</b><em>Pixel tutti uguali.</em></div><div class="r"><span lang="en">Tutte le altre</span><b lang="en">non toccare</b></div></div>
+<h3>Audio (il suono)</h3>
+<div class="imp"><p lang="en">Audio</p><div class="r"><span lang="en">Volume</span><b lang="en">tutto a destra</b><em>Poi regoli il volume dal Mac.</em></div><div class="r"><span lang="en">High-pass filter</span><b lang="en">Accurate (Emulate hardware)</b></div><div class="r"><span lang="en">Interference volume</span><b lang="en">tutto a sinistra</b><em>È un fruscio finto: meglio a zero.</em></div></div>
+<h3>Controls (i tasti)</h3>
+<p>All'inizio sono così. Non devi cambiare niente.</p>
+<p class="box"><b>Tasti:</b> frecce = ti muovi · <b>X</b> = A · <b>Z</b> = B · <b>Invio</b> = START · <b>Cancella</b> (⌫) = SELECT</p>
+<h3>Updates (gli aggiornamenti)</h3>
+<p>Lascia com'è. Quando hai finito, chiudi la finestra: le scelte restano salvate.</p>
+<p class="box"><b>Dice che serve il Game Boy Color?</b> In alto clicca <b>Emulation</b>, poi <b>Emulated Model</b>, poi <span class="t">Pick Automatically</span>. Il gioco si riavvia.</p>
 </section>
 
 <div id="fine">
@@ -168,11 +236,13 @@ small{color:#aab;font-size:15px}[hidden]{display:none!important}ul{padding-left:
 
 <h2>Qualcosa non va?</h2>
 <details><summary>Dice "Questo file non va bene"</summary><p>Il gioco è in un'altra lingua o è già stato modificato. Serve quello italiano, codice DMG-APSI-ITA.</p></details>
-<details><summary>Il file finisce in .zip</summary><p>È un pacchetto chiuso. Aprilo toccandolo (su Windows: tasto destro, <b>Estrai tutto</b>) e usa il file .gbc o .gb che c'è dentro.</p></details>
+<details><summary>Il file finisce in .zip</summary><p>Va bene così. Scegli lo .zip nella pagina <a href="../crea/">Crea il tuo gioco</a>: lo apre lei e ti dà il gioco nuovo già pronto, in .gbc.</p></details>
 <details><summary>Non trovo il gioco che ho scaricato</summary><p>È quasi sempre nella cartella <b>Download</b>. Si chiama <b>Pokemon Giallo - I DATI PERDUTI</b>.</p></details>
 <details><summary>Lemuroid non mostra il gioco</summary><p>Controlla che il file sia dentro la cartella <b>Giochi</b> e che in Lemuroid tu abbia scelto proprio quella.</p></details>
 <details><summary>Si apre il Pokémon Giallo normale</summary><p>All'inizio sembrano uguali. <a href="#controllo">Ecco come capire se è quello giusto</a>.</p></details>
-<details><summary>Chi si muove lascia una scia</summary><p>Nelle impostazioni dell'emulatore spegni <b>Frame Blending</b>.</p></details>
+<details><summary>Chi si muove lascia una scia</summary><p>Spegni <b>Frame Blending</b>. In Lemuroid si chiama <b>Ghosting LCD</b>. Dove si trova: <a href="#imp-android">Android</a>, <a href="#imp-iphone">iPhone</a>, <a href="#imp-mac">Mac</a>. Su Windows: tasto <b>Esc</b>, <b>Options</b>, <b>Graphic Options</b>.</p></details>
+<details><summary>Non sento la musica sull'iPhone</summary><p>In SameBoy apri <b>Settings</b>, poi <b>Audio</b>, e scegli <b>Always</b>. <a href="#imp-iphone">Ecco come</a>.</p></details>
+<details><summary>Lemuroid mi richiede l'ora ogni volta</summary><p>Accendi <b>Salvataggio automatico stato</b>. <a href="#imp-android">Ecco dove si trova</a>.</p></details>
 <p>Non hai risolto? <a href="https://github.com/Giuseppe209/pokemon-giallo-i-dati-perduti/issues">Scrivici qui</a>: dicci che telefono o computer usi e a che passo sei fermo.</p>
 <p><small>Usi Linux o un altro emulatore? Leggi la <a href="https://github.com/Giuseppe209/pokemon-giallo-i-dati-perduti/blob/main/GUIDA_EMULATORI.md">guida agli emulatori</a>. Su un telefono diverso alcune scritte possono cambiare un po'.</small></p>
 <p><small>Mod amatoriale gratuita e non ufficiale. Non è legata a Nintendo, Game Freak, Creatures o The Pokémon Company.</small></p>
@@ -180,6 +250,8 @@ small{color:#aab;font-size:15px}[hidden]{display:none!important}ul{padding-left:
 const N=['android','iphone','windows','mac'],B=[...document.querySelectorAll('[data-v]')];
 function scegli(v,vai){N.forEach(n=>document.getElementById(n).hidden=n!=v);document.getElementById('fine').hidden=!v;B.forEach(b=>b.setAttribute('aria-pressed',b.dataset.v==v));if(vai)document.getElementById(v).scrollIntoView({behavior:'smooth'})}
 B.forEach(b=>b.addEventListener('click',()=>{history.replaceState(null,'','#'+b.dataset.v);scegli(b.dataset.v,true)}));
-const u=navigator.userAgent,h=location.hash.slice(1);
+document.querySelectorAll('a[href^="#imp-"]').forEach(a=>a.addEventListener('click',()=>scegli(a.hash.slice(5))));
+const u=navigator.userAgent,h=location.hash.slice(1).replace('imp-','');
 scegli(N.includes(h)?h:/Android/.test(u)?'android':/iPhone|iPad/.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1)?'iphone':/Windows/.test(u)?'windows':/Macintosh/.test(u)?'mac':'');
+if(/^#imp-/.test(location.hash))document.getElementById(location.hash.slice(1))?.scrollIntoView();
 </script></body></html>
