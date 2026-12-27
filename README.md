@@ -32,6 +32,15 @@ La Kanto che conosci, più fluida e più viva. E dopo la LEGA, un'avventura mai 
 
 ## Novità
 
+### Versione 1.0.3 – 27 dicembre 2026
+Solo correzioni. Storia, testi e lotte non cambiano.
+- **Salvataggio più sicuro:** spegnere uscendo dalle OPZIONI non può più rovinare la partita. Dopo uno spostamento nei BOX, il momento delicato durante SALVA scende a meno di un secondo. Come sempre, non spegnere mentre il gioco salva.
+- **Set di mosse:** se spostavi un POKéMON nei BOX e riavviavi senza salvare, potevi perdere i suoi set. Corretto.
+- **Game Boy Advance, SP e Micro (Goomba Color):** la schermata dell'ora restava ferma per più di 4 minuti. Ora 4 secondi, poi si gioca senza orologio. Come salvare lì: [Guida agli emulatori](GUIDA_EMULATORI.md#goomba-color-game-boy-advance-sp-e-micro).
+- **Scene animate:** in casi rari una scena poteva non finire. Corretto.
+- **PRIMEAPE:** al livello 45 ora STRIDIO compare tra le mosse da imparare.
+- **Grafica:** via alcuni lampi e colori sbagliati, e piccoli difetti di acqua, personaggi e filmato finale.
+
 ### Versione 1.0.2 – 26 dicembre 2026
 Rivincite più giuste. Storia, mappe e probabilità di cattura non cambiano.
 - **Livelli:** nelle rivincite dopo la LEGA gli avversari seguono la media dei tuoi 3 POKéMON più forti, non più solo il più forte. Con un livello 100 e gli altri a 50, prima arrivavano a 100, ora a 66.
@@ -42,7 +51,7 @@ Due correzioni. Storia, testi e lotte non cambiano.
 - Isola del vulcano: se arrivavi in BICI, BLAINE poteva non uscire di casa. Ora esce.
 - Quando riprendevi PIKACHU dal BOX poteva comparire sopra il PC o fuori dalla stanza. Ora parte da dove sei tu.
 
-**Hai già la 1.0 o la 1.0.1?** Salva dal menu START, crea il gioco nuovo partendo dalla ROM **originale**, dagli lo stesso nome di prima e scegli CONTINUA: la partita resta.
+**Hai già una versione precedente?** Salva dal menu START, crea il gioco nuovo partendo dalla ROM **originale**, dagli lo stesso nome di prima e scegli CONTINUA: la partita resta.
 
 ### La storia continua
 - Dopo la LEGA il gioco non finisce: comincia una nuova avventura, in più atti e capitoli.
@@ -254,13 +263,13 @@ Controlla i codici qui sotto: quelli della tua ROM devono essere uguali a quelli
 ### Versione e codici di controllo
 
 <!-- CHECKSUM:INIZIO -->
-**Versione 1.0.2** – file della patch: `pokemon-giallo-i-dati-perduti-v1.0.2.bps`
+**Versione 1.0.3** – file della patch: `pokemon-giallo-i-dati-perduti-v1.0.3.bps`
 
 | File | Grandezza | CRC32 | MD5 | SHA-1 |
 |---|---|---|---|---|
 | ROM di partenza (Pokémon Giallo italiano) | 1.048.576 byte | `8B56FE33` | `3343ceca5dd6586e4774609526167d55` | `05bb8e99f24d498613930949730afa8024e77d08` |
-| Gioco finito, dopo la patch | 2.097.152 byte | `F49C53FE` | `b403fa285ea636af382bd3ab2a008783` | `5ec8efceb5cb19abc3a798e220f532ca08ee2107` |
-| Patch | 926.753 byte | `2144DF1C` | `2d595bff582d73ecb888698eb30781df` | `a185f4c44d3cef4873082d02e5fcb8d8614b912d` |
+| Gioco finito, dopo la patch | 2.097.152 byte | `29496B4D` | `9701ad9ffe31451d06aba7d9815f371a` | `aef55fec128ee139bf0b3d3d2e4899201fb38ba4` |
+| Patch | 927.042 byte | `2144DF1C` | `ddffad2205c3651783cce57ee9ef97e6` | `23665ebd7a60edb665e580b69dcb4cdb6a44f58c` |
 <!-- CHECKSUM:FINE -->
 
 ---

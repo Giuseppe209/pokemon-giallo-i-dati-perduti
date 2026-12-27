@@ -10,6 +10,7 @@ Ti serve il gioco già pronto, cioè la tua ROM con la patch applicata: vedi le 
 | **PC** (Windows, Mac, Linux) | [SameBoy](#sameboy-pc) | [mGBA](#mgba-pc), [VisualBoyAdvance-M](#visualboyadvance-m-pc) |
 | **Android** | [RetroArch con Gambatte](#retroarch-android-iphone-pc) | [Lemuroid](#lemuroid-android), [Nostalgia.GBC](#nostalgiagbc-android) |
 | **iPhone e iPad** | [SameBoy](#sameboy-iphone-e-ipad) | [RetroArch](#retroarch-android-iphone-pc), [Delta](#delta-iphone-e-ipad) |
+| **Game Boy Advance, SP e Micro** (con cartuccia a scheda SD) | [Goomba Color](#goomba-color-game-boy-advance-sp-e-micro) | – |
 
 Le prove sono state fatte su computer. Per i telefoni sono stati provati i motori delle app (Gambatte, mGBA, SameBoy), non le app su un telefono vero.
 I nomi dei menu possono cambiare un po' da una versione all'altra.
@@ -149,6 +150,22 @@ Dall'[App Store](https://apps.apple.com/it/app/sameboy/id6496971295).
 ### Delta (iPhone e iPad)
 Dall'App Store. Importa il file `.gbc` con il pulsante **+**.
 Non è stato provato con la mod: fai il [controllo dell'orologio](#il-mio-emulatore-non-è-in-elenco).
+
+---
+
+## Game Boy Advance, SP e Micro
+
+### Goomba Color (Game Boy Advance, SP e Micro)
+Sito: [dwedit.org](https://www.dwedit.org/gba/goombacolor.php)
+
+È l'emulatore che molte cartucce con scheda SD usano per i giochi Game Boy Color. Usa la versione **2019** o una più nuova: la vecchia *alpha 6*, presente su alcune cartucce, ha gli stati salvati disattivati e una grafica incompleta.
+
+**⚠️ Per salvare:** fai **SALVA** dal menu START, poi premi **L+R** per aprire il menu di Goomba, esci con **B** e solo dopo spegni. Senza L+R il salvataggio si perde.
+Provalo subito a inizio partita: alla riaccensione deve comparire CONTINUA.
+
+**Orologio:** Goomba non lo gestisce, quindi si gioca senza. Serve la mod **1.0.3** o più nuova: con le versioni prima, la schermata dell'ora resta ferma per più di 4 minuti.
+
+**Cosa è stato provato:** Goomba Color dentro un emulatore, non su una console vera.
 
 ---
 
