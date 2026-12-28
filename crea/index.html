@@ -44,9 +44,13 @@ small{color:#aab;font-size:15px}a{color:#94c8c8}a.b{color:#08080e}
 <h2>Guarda come si fa</h2>
 <video src="come-si-fa.mp4" poster="come-si-fa.jpg" controls playsinline preload="none" aria-label="Video: come si crea il gioco"></video>
 <p><small>Il tuo file resta sul tuo telefono o computer: non viene inviato a nessuno. Qui c'è solo la patch: il gioco originale lo ricavi dalla tua cartuccia.</small></p>
-<p><small>Contiamo solo quante volte viene scaricato il gioco, con GoatCounter: niente cookie e niente nomi.</small></p>
+<p><small>Contiamo in forma anonima quante volte si apre questa pagina, quante volte il file scelto va bene o no e quante volte si scarica il gioco, con GoatCounter: niente cookie e niente nomi.</small></p>
 <p><small>Mod amatoriale gratuita e non ufficiale. Non è legata a Nintendo, Game Freak, Creatures o The Pokémon Company.</small></p>
 </main><script>
+// contatore anonimo: un +1 per nome a ogni apertura della pagina; se non risponde, la pagina funziona lo stesso
+const DA=/Instagram|FBAN|FBAV|FB_IAB|Barcelona|musical_ly|BytedanceWebview|TikTok|trill/i.test(navigator.userAgent)?'-da-social':'',FATTI={};
+function conta(n){if(FATTI[n])return;FATTI[n]=1;try{navigator.sendBeacon('https://idatiperduti.goatcounter.com/count?p='+n+'&t='+n+'&e=true&rnd='+Math.random().toString(36).slice(2))}catch(_){}}
+conta('crea-aperta'+DA);
 const $=i=>document.getElementById(i),TAB=Array.from({length:256},(_,n)=>{for(let k=0;k<8;k++)n=n&1?n>>>1^0xEDB88320:n>>>1;return n>>>0});
 const crc=b=>{let c=~0;for(let i=0;i<b.length;i++)c=c>>>8^TAB[(c^b[i])&255];return ~c>>>0};
 const u32=(b,i)=>(b[i]|b[i+1]<<8|b[i+2]<<16|b[i+3]<<24)>>>0;
@@ -99,14 +103,13 @@ $('rom').addEventListener('change',async e=>{
     else if(S[0]==0x52&&S[1]==0x61&&S[2]==0x72||S[0]==0x37&&S[1]==0x7A)return dico('Questo è un pacchetto .rar o .7z e non posso aprirlo. Aprilo tu, poi scegli il file .gbc o .gb che c\'è dentro.','no');
     const c=crc(S);
     if(c==u32(P,z-8))return dico('✅ Questo è già il gioco nuovo, quello giusto: puoi giocarci subito!','si');
-    if(c!=u32(P,z-12))return dico('Questo file non va bene. Serve Pokémon Giallo in italiano, mai modificato. Sulla cartuccia c\'è scritto DMG-APSI-ITA. In un\'altra lingua non funziona.','no');
-    const O=applica(P,S);if(crc(O)!=u32(P,z-8))throw 0;
+    if(c!=u32(P,z-12))return conta('file-sbagliato'),dico('Questo file non va bene. Serve Pokémon Giallo in italiano, mai modificato. Sulla cartuccia c\'è scritto DMG-APSI-ITA. In un\'altra lingua non funziona.','no');
+    const O=applica(P,S);if(crc(O)!=u32(P,z-8))throw 0;conta('gioco-creato');
     if(url)URL.revokeObjectURL(url);url=URL.createObjectURL(new Blob([O],{type:'application/octet-stream'}));
     $('giu').href=url;$('giu').download='Pokemon Giallo - I DATI PERDUTI.gbc';$('giu').hidden=$('poi').hidden=false;$('app2').hidden=$('app').hidden;dico('Pronto! Il gioco nuovo è stato creato. Non hai ancora finito: tocca il pulsante 2 per scaricarlo.','si');
   }catch(_){dico('Qualcosa è andato storto. Controlla la connessione, ricarica la pagina e riprova.','no')}
   e.target.value=''});
-// contatore: un +1 per ogni pagina aperta in cui si scarica il gioco; se non risponde, il download va avanti lo stesso
-$('giu').addEventListener('click',()=>{try{navigator.sendBeacon('https://idatiperduti.goatcounter.com/count?p=gioco-scaricato&t=Gioco%20scaricato&e=true&rnd='+Math.random().toString(36).slice(2))}catch(_){}},{once:true});
+$('giu').addEventListener('click',()=>{conta('gioco-scaricato');if(DA)conta('scaricato'+DA)});
 // dentro le app dei social (Instagram, Facebook, TikTok, Threads) il download non parte: avviso
 if(/Instagram|FBAN|FBAV|FB_IAB|Barcelona|musical_ly|BytedanceWebview|TikTok|trill/i.test(navigator.userAgent)){
   const A=document.getElementById('app'),K=document.getElementById('copia-link'),I=location.origin+location.pathname;A.hidden=false;

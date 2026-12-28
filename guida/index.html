@@ -272,8 +272,13 @@ small{color:#aab;font-size:15px}[hidden]{display:none!important}ul{padding-left:
 <details><summary>Lemuroid mi richiede l'ora ogni volta</summary><p>Accendi <b>Salvataggio automatico stato</b>. <a href="#imp-android">Ecco dove si trova</a>.</p></details>
 <p>Non hai risolto? <a href="https://github.com/Giuseppe209/pokemon-giallo-i-dati-perduti/issues">Scrivici qui</a>: dicci che telefono o computer usi e a che passo sei fermo.</p>
 <p><small>Usi Linux o un altro emulatore? Leggi la <a href="https://github.com/Giuseppe209/pokemon-giallo-i-dati-perduti/blob/main/GUIDA_EMULATORI.md">guida agli emulatori</a>. Su un telefono diverso alcune scritte possono cambiare un po'.</small></p>
+<p><small>Contiamo in forma anonima quante volte si apre questa pagina, con GoatCounter: niente cookie e niente nomi.</small></p>
 <p><small>Mod amatoriale gratuita e non ufficiale. Non è legata a Nintendo, Game Freak, Creatures o The Pokémon Company.</small></p>
 </main><script>
+// contatore anonimo: un +1 per nome a ogni apertura della pagina; se non risponde, la pagina funziona lo stesso
+const DA=/Instagram|FBAN|FBAV|FB_IAB|Barcelona|musical_ly|BytedanceWebview|TikTok|trill/i.test(navigator.userAgent)?'-da-social':'',FATTI={};
+function conta(n){if(FATTI[n])return;FATTI[n]=1;try{navigator.sendBeacon('https://idatiperduti.goatcounter.com/count?p='+n+'&t='+n+'&e=true&rnd='+Math.random().toString(36).slice(2))}catch(_){}}
+conta('guida-aperta'+DA);
 const N=['android','iphone','windows','mac'],B=[...document.querySelectorAll('[data-v]')];
 function scegli(v,vai){N.forEach(n=>document.getElementById(n).hidden=n!=v);document.getElementById('fine').hidden=!v;B.forEach(b=>b.setAttribute('aria-pressed',b.dataset.v==v));if(vai)document.getElementById(v).scrollIntoView({behavior:'smooth'})}
 B.forEach(b=>b.addEventListener('click',()=>{history.replaceState(null,'','#'+b.dataset.v);scegli(b.dataset.v,true)}));
