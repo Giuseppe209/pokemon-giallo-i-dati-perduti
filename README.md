@@ -32,6 +32,12 @@ La Kanto che conosci, più fluida e più viva. E dopo la LEGA, un'avventura mai 
 
 ## Novità
 
+### Versione 1.0.5 – 28 dicembre 2026
+Una correzione per l'orologio.
+- **Data che correva da sola:** su alcuni emulatori la data saltava avanti a ogni apertura del menu START. Il gioco azzerava il conto dei giorni, l'emulatore ignorava la richiesta e quei giorni venivano sommati di nuovo. Ora restano contati una volta sola.
+- **La tua data è già sbagliata?** Passa alla 1.0.5 e rifai REGOLA una volta: OPZIONI, terza pagina, OROLOGIO.
+- Il problema è stato segnalato su **My Boy! (Android)**, dove la correzione non è ancora stata provata. Su questi emulatori REGOLA cambia la data ma non l'ora, che resta quella dell'emulatore.
+
 ### Versione 1.0.4 – 28 dicembre 2026
 Una correzione importante per chi vuole vedere il finale.
 - **TORRE POKéMON:** se il POKéMON nuovo in cima alla TORRE scappava durante la storia, non tornava più e il POKéDEX non si poteva completare. Ora torna in cima alla TORRE dal giorno dopo, dalle 18 a mezzanotte, finché non lo catturi. Senza orologio lo trovi a qualsiasi ora.
@@ -269,13 +275,13 @@ Controlla i codici qui sotto: quelli della tua ROM devono essere uguali a quelli
 ### Versione e codici di controllo
 
 <!-- CHECKSUM:INIZIO -->
-**Versione 1.0.4** – file della patch: `pokemon-giallo-i-dati-perduti-v1.0.4.bps`
+**Versione 1.0.5** – file della patch: `pokemon-giallo-i-dati-perduti-v1.0.5.bps`
 
 | File | Grandezza | CRC32 | MD5 | SHA-1 |
 |---|---|---|---|---|
 | ROM di partenza (Pokémon Giallo italiano) | 1.048.576 byte | `8B56FE33` | `3343ceca5dd6586e4774609526167d55` | `05bb8e99f24d498613930949730afa8024e77d08` |
-| Gioco finito, dopo la patch | 2.097.152 byte | `0EDD034C` | `7bc50afdb0d8404c17395a0f9d73de20` | `a8f39b42ddf90fe2aeab3b3f548c68629f3a101d` |
-| Patch | 927.042 byte | `2144DF1C` | `1abe75d5162cf6b1f6efd16da0ea7262` | `b85bfc06204049c258e840d325116c6ddf3f6fd4` |
+| Gioco finito, dopo la patch | 2.097.152 byte | `03873FD0` | `5d4b43c4d017192e59e1f1324b579c3d` | `4757b5f53a39832a0c261cd860a1d3db9de73e60` |
+| Patch | 927.113 byte | `2144DF1C` | `febd4a9cce434079399f37743a1c20e8` | `214cf59c096150af1df2630ccf1347e4a350c9da` |
 <!-- CHECKSUM:FINE -->
 
 ---
@@ -304,7 +310,7 @@ Le prove sono state fatte su computer, con versioni del gioco dal 21 al 23 dicem
 | **RetroArch**, core **TGB Dual** | computer, Android, iPhone | il core sì, l'app no | **da evitare**: l'orologio si perde ogni volta che chiudi |
 | **Lemuroid** | Android | il suo motore (Gambatte) sì, l'app no | lascia acceso il salvataggio automatico dello stato, altrimenti l'orologio si perde |
 | **Delta**, **Provenance**, **SameBoy per iPhone** | iPhone, iPad | non provato | – |
-| **GBC.emu**, **My OldBoy!**, **Pizza Boy**, **John GBAC** | Android | non provato | – |
+| **GBC.emu**, **My Boy!**, **My OldBoy!**, **Pizza Boy**, **John GBAC** | Android | non provato | – |
 | **Game Boy Color vero** | cartuccia con orologio | non provato | – |
 
 Con un emulatore non provato, controlla l'orologio così: regola l'ora, salva, chiudi del tutto l'app, aspetta 5 minuti e riapri.
