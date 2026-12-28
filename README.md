@@ -32,6 +32,11 @@ La Kanto che conosci, più fluida e più viva. E dopo la LEGA, un'avventura mai 
 
 ## Novità
 
+### Versione 1.0.4 – 28 dicembre 2026
+Una correzione importante per chi vuole vedere il finale.
+- **TORRE POKéMON:** se il POKéMON nuovo in cima alla TORRE scappava durante la storia, non tornava più e il POKéDEX non si poteva completare. Ora torna in cima alla TORRE dal giorno dopo, dalle 18 a mezzanotte, finché non lo catturi. Senza orologio lo trovi a qualsiasi ora.
+- **L'hai già perso?** Passa alla 1.0.4 e continua la tua partita: lo ritrovi.
+
 ### Versione 1.0.3 – 27 dicembre 2026
 Solo correzioni. Storia, testi e lotte non cambiano.
 - **Salvataggio più sicuro:** spegnere uscendo dalle OPZIONI non può più rovinare la partita. Dopo uno spostamento nei BOX, il momento delicato durante SALVA scende a meno di un secondo. Come sempre, non spegnere mentre il gioco salva.
@@ -230,6 +235,7 @@ Oltre 60 correzioni, dall'elenco dei bug noti del progetto pret. Alcuni esempi:
 1. **Serve la modalità Game Boy Color.** Lascia l'emulatore su "Automatico" oppure scegli "Game Boy Color".
    Se vedi l'avviso che il gioco è solo per Game Boy Color, la modalità è sbagliata.
 2. **Alcuni POKéMON sono unici.** Se li batti puoi perderli <ins>**per sempre**</ins>: i leggendari di Kanto non tornano.
+   Anche scappare dalla lotta può farli sparire.
    Salva dal menu START prima di sfidarli. Per vedere il finale servono tutti i POKéMON del POKéDEX.
 3. **Non caricare stati rapidi di una versione vecchia.** Uno stato rapido (il salvataggio dell'emulatore) va bene solo con la
    versione del gioco con cui è stato fatto: con un'altra il gioco può bloccarsi. Quando cambi versione, salva dal menu START,
@@ -263,13 +269,13 @@ Controlla i codici qui sotto: quelli della tua ROM devono essere uguali a quelli
 ### Versione e codici di controllo
 
 <!-- CHECKSUM:INIZIO -->
-**Versione 1.0.3** – file della patch: `pokemon-giallo-i-dati-perduti-v1.0.3.bps`
+**Versione 1.0.4** – file della patch: `pokemon-giallo-i-dati-perduti-v1.0.4.bps`
 
 | File | Grandezza | CRC32 | MD5 | SHA-1 |
 |---|---|---|---|---|
 | ROM di partenza (Pokémon Giallo italiano) | 1.048.576 byte | `8B56FE33` | `3343ceca5dd6586e4774609526167d55` | `05bb8e99f24d498613930949730afa8024e77d08` |
-| Gioco finito, dopo la patch | 2.097.152 byte | `29496B4D` | `9701ad9ffe31451d06aba7d9815f371a` | `aef55fec128ee139bf0b3d3d2e4899201fb38ba4` |
-| Patch | 927.042 byte | `2144DF1C` | `ddffad2205c3651783cce57ee9ef97e6` | `23665ebd7a60edb665e580b69dcb4cdb6a44f58c` |
+| Gioco finito, dopo la patch | 2.097.152 byte | `0EDD034C` | `7bc50afdb0d8404c17395a0f9d73de20` | `a8f39b42ddf90fe2aeab3b3f548c68629f3a101d` |
+| Patch | 927.042 byte | `2144DF1C` | `1abe75d5162cf6b1f6efd16da0ea7262` | `b85bfc06204049c258e840d325116c6ddf3f6fd4` |
 <!-- CHECKSUM:FINE -->
 
 ---
